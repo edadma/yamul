@@ -1,0 +1,153 @@
+// The iconeme concepts, in assignment order.
+//
+// Each line: NAME tier group [=form] gloss
+//   tier 1   must be a CV iconeme (the shortest, most frequent words)
+//   tier 2+  may be CV or CVn; earlier lines get first pick
+//   group    semantic field; forms in one group are kept far apart
+//   =form    pins the form by hand instead of letting tools/yamul.sl choose
+//
+// ORDER IS LOAD-BEARING. Forms are assigned greedily from the top, so a new
+// concept goes at the END of the file; anywhere else reshuffles every line
+// below it. Removing a concept frees its form and reshuffles nothing above it.
+
+// tier 1: particles
+PRED      1 gram    marks where the subject ends and the predicate begins
+OBJ       1 gram    marks a direct object
+OF        1 gram    attributive linker: genitive, relative clause, complement clause
+ASK       1 gram    question marker; in compounds, the question word
+NOT       1 gram    negation; alone, "no"
+YES       1 gram    affirmation; alone, "yes"; as a modifier, "true"
+AND       1 gram =mu  and; in compounds, joined, together
+OR        1 gram    or
+BUT       1 gram    but
+IF        1 gram    if; potential condition
+BECAUSE   1 gram    because, cause-clause opener
+WITH      1 gram    with, using, accompanied by
+// tier 1: pronouns, number, deixis, time, mood
+SELF      1 pron    I, me; in compounds, own
+YOU       1 pron    you (one person or many)
+THEY      1 pron    he, she, it, they
+ONE       1 quant   one; single
+TWO       1 quant   two; pair
+MANY      1 quant   many, plural
+ALL       1 quant   all, every
+NONE      1 quant   none, nothing, zero
+HERE      1 space   here, this
+THERE     1 space   there, that
+NOW       1 time    now, present
+BEFORE    1 time    before, past
+AFTER     1 time    after, future
+POSSIBLE  1 mode    can, may, possible
+NECESSARY 1 mode    must, necessary
+SAME      1 qual    same, like, as
+OTHER     1 qual    other, different
+DO        1 act     do, act, action
+
+// tier 2: core content
+THINK     2 mind =ya  think, mind, idea
+PERSON    2 life    person, human
+THING     2 thing   thing, object, entity
+PLACE     2 space   place, location
+TIME      2 time    time, occasion, when
+WAY       2 thing   way, manner, method
+THREE     2 quant   three
+FOUR      2 quant   four
+FIVE      2 quant   five
+TEN       2 quant   ten
+SOME      2 quant   some, a few
+MORE      2 quant   more, -er
+LESS      2 quant   less, fewer
+PART      2 quant   part, piece; divide
+UP        2 space   up, above, over
+DOWN      2 space   down, below, under
+INSIDE    2 space   inside, in, within
+OUTSIDE   2 space   outside, out
+TOWARD    2 space   to, toward; purpose
+AWAY      2 space   from, away
+BEGIN     2 time    begin, start
+END       2 time    end, finish, completed
+CONTINUE  2 time    continue, ongoing
+AGAIN     2 time    again, repeat
+CHANGE    2 time    change, become
+WANT      2 mode    want, wish
+KNOW      2 mind    know, understand
+FEEL      2 mind    feel, sense, emotion
+SEE       2 mind    see, look, watch
+HEAR      2 mind    hear, listen
+SAY       2 mind    say, speak, word
+LOVE      2 mind    love, care for
+MAKE      2 act     make, create, build
+GIVE      2 act     give, send
+TAKE      2 act     take, get, receive
+GO        2 act     go, leave
+COME      2 act     come, arrive
+MOVE      2 act     move, motion
+EAT       2 act     eat, food
+LIVE      2 life    live, alive, life
+EXIST     2 life    exist, there is
+WATER     2 nature  water, liquid
+FIRE      2 nature  fire, burn
+EARTH     2 nature  earth, ground, land
+AIR       2 nature  air, wind, breath
+GOOD      2 qual    good, well
+BAD       2 qual    bad, badly
+BIG       2 qual    big, great
+SMALL     2 qual    small, little
+
+// tier 3: specific content
+FRONT     3 space   front, face, before (in space)
+BACK      3 space   back, behind
+NEAR      3 space   near, close
+FAR       3 space   far, distant
+PATH      3 space   path, road, line
+AROUND    3 space   around, surrounding
+OLD       3 time    old
+NEW       3 time    new, young
+TRY       3 mode    try, attempt
+ALLOW     3 mode    allow, let
+PREVENT   3 mode    prevent, stop
+REMEMBER  3 mind    remember, memory
+NAME      3 mind    name, call
+FEAR      3 mind    fear, afraid
+CAUSE     3 act     cause, make happen
+HELP      3 act     help
+HARM      3 act     harm, hurt, attack
+TRUST     3 mind    trust, believe, faith
+USE       3 act     use, tool
+HOLD      3 act     hold, keep, have
+SLEEP     3 life    sleep, rest
+WORK      3 act     work, labour
+BREAK     3 act     break
+DIE       3 life    die, dead, death
+BODY      3 life    body
+HEAD      3 life    head
+HAND      3 life    hand, arm
+FOOT      3 life    foot, leg
+EYE       3 life    eye
+MOUTH     3 life    mouth
+HEART     3 life    heart, centre
+MALE      3 life    male
+FEMALE    3 life    female
+PARENT    3 life    parent
+CHILD     3 life    child, offspring
+SKY       3 nature  sky, heaven
+STONE     3 nature  stone, rock, hard material
+PLANT     3 nature  plant, tree, growth
+ANIMAL    3 nature  animal
+SOUND     3 thing   sound, noise
+COLOR     3 thing   colour
+FORM      3 thing   form, shape, structure
+HOT       3 qual    hot, warm
+COLD      3 qual    cold, cool
+BRIGHT    3 qual    bright, light
+DARK      3 qual    dark, darkness
+HARD      3 qual    hard, solid
+SOFT      3 qual    soft
+SHARP     3 qual    sharp, pointed
+LONG      3 qual    long, tall
+STRONG    3 qual    strong, power
+BEAUTIFUL 3 qual    beautiful
+FULL      3 qual    full
+EMPTY     3 qual    empty
+FAST      3 qual    fast, quick
+STILL     3 qual    still, calm, unmoving

@@ -1,332 +1,284 @@
-# yamul — grammar and usage
+# yamu — grammar and usage
 
-How to read, write, and compose yamul. For the language's design
-philosophy and the iconeme system that underlies its vocabulary, see
-[design.md](design.md). For the dictionaries, see
-[iconemes.md](iconemes.md) (single iconemes) and
-[lexicon.md](lexicon.md) (compounds).
+How to pronounce, write and build sentences in yamu. For why the
+language is shaped this way, see [design.md](design.md); for the
+dictionaries, [iconemes.md](iconemes.md) and [lexicon.md](lexicon.md).
+
+Every yamu line in this file that starts with `> *` is checked by
+`slate tools/yamul.sl check`.
 
 
 ---
 
-## 1. Phonology
+## 1. Sounds
 
 ### Vowels (5)
-Universal five-vowel system. No length, no nasalization, no tone.
 
 | Letter | IPA | Like |
 |---|---|---|
-| a | /a/ | father |
-| e | /e/ | bet |
-| i | /i/ | machine |
-| o | /o/ | go (pure, no glide) |
-| u | /u/ | boot |
+| a | /a/ | f**a**ther |
+| e | /e/ | b**e**t |
+| i | /i/ | mach**i**ne |
+| o | /o/ | g**o**, without the glide |
+| u | /u/ | b**oo**t |
 
-### Consonants (17)
+### Consonants (16)
 
-| Letter | IPA | Like |
+| Letter | IPA | Like | Letter | IPA | Like |
+|---|---|---|---|---|---|
+| p | /p/ | **p**in | f | /f/ | **f**an |
+| b | /b/ | **b**in | s | /s/ | **s**un |
+| t | /t/ | **t**en | x | /ʃ/ | **sh**oe |
+| d | /d/ | **d**en | c | /tʃ/ | **ch**air |
+| k | /k/ | **k**in | m | /m/ | **m**an |
+| g | /g/ | **g**o | n | /n/ | **n**o |
+| w | /w/ | **w**in | l | /l/ | **l**eaf |
+| y | /j/ | **y**es | r | /ɾ/ | Spanish *pe**r**o*, one tap |
+
+Letters not used: *h j q v z*.
+
+### The syllable
+
+**Every syllable is CV or CVn**: one consonant, one vowel, and
+optionally a final *n*. Nothing else — no syllable starts with a vowel,
+no two vowels are adjacent, and no consonant but *n* ever ends a
+syllable. *yi* and *wu* do not occur.
+
+**Every iconeme is exactly one syllable**, so splitting a word into
+syllables splits it into iconemes. And that split is never in doubt: an
+*n* belongs to the syllable before it when no vowel follows it, and
+starts the next syllable when one does.
+
+| Written | Split | Iconemes |
 |---|---|---|
-| p | /p/ | pin |
-| b | /b/ | bin |
-| t | /t/ | ten |
-| d | /d/ | den |
-| k | /k/ | kin |
-| g | /g/ | go |
-| m | /m/ | man |
-| n | /n/ | no |
-| f | /f/ | fan |
-| s | /s/ | sun |
-| h | /h/ | hat |
-| c | /tʃ/ | **ch**air |
-| x | /ʃ/ | **sh**oe |
-| l | /l/ | leaf |
-| r | /ɾ/ | Spanish *pe**r**o* (single tap) |
-| w | /w/ | win |
-| y | /j/ | yes |
+| *xinan* | xi-nan | WATER + DOWN — "rain" |
+| *teganne* | te-gan-ne | BRIGHT + TIME + AFTER — "tomorrow" |
+| *tegane* | te-ga-ne | BRIGHT + PLANT + AFTER — a different word |
 
-**Total: 22 phonemes.** Letters *j q v z* are not used.
+`slate tools/yamul.sl split WORD` does this mechanically.
 
-### Phonotactics
-Syllable shape: **(C)V(V)(N|L)**
-- Optional onset (one consonant max — no clusters ever)
-- Mandatory vowel nucleus, optionally a second different vowel
-- Optional coda: only nasals (m, n) or liquids (l, r) — never stops or
-  fricatives
+### Final *n*
+
+A final *n* takes the place of the consonant after it: it is said *m*
+before *p b m* and *ng* before *k g*, and written *n* always (*konpun*
+is said "kompun"). Before *n* or *m* it is a held nasal: *gunna* is
+"gun-na", not "guna".
 
 ### Stress
-Penultimate, predictable, non-contrastive. *yamul* is /ˈja.mul/,
-*kaecur* is /ˈkae.tʃuɾ/, *fonkeu* is /ˈfon.keu/. No memorization needed.
+
+**The first syllable of every word is stressed.** Because a word starts
+with its head, the stress falls on the head, and it tells the listener
+where each word begins: *pe si tin* (three words, three stresses) is
+heard differently from a compound *pesitin* (one stress).
 
 
 ---
 
-## 2. Writing system
+## 2. Writing
 
-- **Latin alphabet, 22 letters.** One letter ↔ one phoneme. No silent
-  letters, no diacritics, no digraphs.
-- **Letters used:** a b c d e f g h i k l m n o p r s t u w x y
-- **Letters not used:** j q v z
-- **No capitalization at all.** Single case only. Sentence boundaries are
-  marked by punctuation. Proper nouns get no special treatment.
-- **Punctuation:** standard international set — . , ? ! : ; " ( ) — used
-  as in English.
-- **Numbers:** Arabic numerals 0–9.
-- **Word boundaries:** spaces between words, as in English/most
-  European languages.
-
-Spelling is fully transparent: anyone who can sound out the letters has
-pronounced the word correctly. Anyone who has heard a word can spell it.
+- Latin letters, one per sound, no capitals, no diacritics.
+- Words are separated by spaces; **a compound is written as one word**.
+- Ordinary punctuation, used as in English. A comma is required where
+  §4 says so.
+- Numbers may be written in digits.
 
 
 ---
 
-## 3. Word formation
+## 3. Words
 
-### Standalone iconemes
-Most iconemes can stand alone as one-word lexical items expressing their
-bare hue — *xu* = SELF = "I," *ku* = YOU, *fon* = WATER. Pronouns,
-particles, and basic substances are typically single iconemes.
+### Iconemes and compounds
 
-### Compounds (multi-iconeme words)
-Specificity comes from combining iconemes into longer words:
+An **iconeme** is a one-syllable unit with a broad meaning: *xi* is
+WATER, *son* FIRE, *tin* SEE. A **word** is one iconeme or a compound of
+several.
 
-| Compound | Iconemes | Meaning |
+**A compound is head-first**: the first iconeme says what the thing is,
+and each one after it narrows the word so far.
+
+| Word | Parts | Meaning |
 |---|---|---|
-| *fonkeu* | WATER + PATH | river |
-| *fonyim* | WATER + DOWN | rain |
-| *bumyar* | EARTH + INSIDE | house |
-| *fonxinyar* | WATER + FIRE + INSIDE | drunkenness (lit. internal fiery water) |
+| *xison* | WATER + FIRE | strong drink — water with fire in it |
+| *sonxi* | FIRE + WATER | — fire with water in it |
+| *xiren* | WATER + PATH | river |
+| *senrungen* | PERSON + KNOW + GIVE | teacher |
 
-Compounds are written as one word — no hyphen, no internal space — and
-their parts are recovered by the parser, not by the writer. The full
-compound dictionary is in [lexicon.md](lexicon.md).
+**Every modifier is compounded into the word it modifies.** "Cold water"
+is *xipin*, "a good person" *senyo*, "two people" *sengo*, "we" *pepi*
+(SELF + MANY), "see clearly" *tinte*. There are no free-standing
+adjectives or adverbs, which is what lets a sentence be parsed by
+counting words (§4). Compounds past three iconemes read badly; use *de*
+instead.
 
-### Head-first compound rule
-The **first iconeme is the head**; each subsequent iconeme modifies the
-running compound. WATER + FIRE = *fonxin* "fiery water" (alcohol);
-FIRE + WATER = *xinfon* "watery fire" (ember). Order matters. Long
-compounds (5+ iconemes) are fully supported.
+A compound's meaning is settled by use, not by arithmetic: *tepon*
+(BRIGHT + EYE) is the sun, not every bright eye. The ones in use are in
+[lexicon.md](lexicon.md); new ones are coined freely.
 
-### Longest-match parsing
-Word interiors are parsed by greedy left-to-right longest match against
-the iconeme inventory — exactly like a programming language lexer. At
-each position the reader takes the longest sequence that is a valid
-iconeme, then continues. The iconeme inventory is therefore a fixed,
-ordered, authoritative lexicon; adding a new iconeme can re-parse
-existing words (as in natural-language reanalysis: English *hamburger*
-→ *ham* + *burger*).
+### Particles
 
-### Parse-sensitivity in coining
-Because parsing is greedy, coining is parse-sensitive. For example,
-KNOW + JOIN = *mi* + *ul* would form *miul*, but the iconeme *miul*
-already means DARK — longest-match silently re-parses the compound as
-the unrelated existing word. The `gen.py` tokenizer catches this:
-`python3 gen.py tokenize miul` reports `miul (DARK)`, not `mi + ul`.
-Any new coinage should be run through the tokenizer before it's added
-to the lexicon.
+A few iconemes standing alone are grammar rather than content:
+
+| Particle | Iconeme | Job |
+|---|---|---|
+| *si* | PRED | ends the subject, begins the predicate |
+| *ka* | OBJ | introduces a direct object |
+| *de* | OF | attaches a phrase or clause to a noun |
+| *mu* | AND | and |
+| *xo* | OR | or |
+| *tu* | BUT | but |
+| *wa* | NOT | not; alone, "no" |
+| *ro* | YES | indeed; alone, "yes" |
+| *ce* | ASK | at the end of a sentence, a yes/no question |
 
 
 ---
 
-## 4. Sentence grammar
+## 4. Sentences
 
-### Typological profile
-Isolating–agglutinative hybrid · head-initial · strict SVO · no
-inflection of any kind · no gender · no articles · no agreement · no
-obligatory tense · no obligatory plural.
-
-### Word order
+### The shape
 
 ```
-SUBJECT  VERB  OBJECT  [adverbials]  [sentence-final particles]
+[opening ,]  SUBJECT  si  [markers]  PREDICATE  [ka OBJECT]...  [PREPOSITION OBJECT]...
 ```
 
-Position alone marks subject and object. No case marking on core
-arguments.
+- **The subject** is one word, optionally followed by *de* phrases. It
+  ends at *si*, which is always present — after a pronoun too.
+- **The predicate** is one word: a verb, a quality or a noun. There is
+  no "to be": *xi si pin* is "the water is cold" and *cu si sen* "they
+  are a person".
+- **Each direct object** is introduced by *ka*.
+- **A prepositional phrase** is two bare words in a row after the
+  predicate or an object: the first is the relation (*bin* INSIDE,
+  *ge* TOWARD, *fi* AWAY, *fu* WITH, *xan* UP, …), the second its
+  object.
 
-### Modification (all head-initial)
+Because modifiers are compounded, every word after *si* is a marker, the
+predicate, *ka*, an object, a relation or *de* — and its position says
+which.
 
-| Construction | Order | Example |
+> *pe si tin ka la.*
+
+"I see you."
+
+> *xipin si yo.*
+
+"Cold water is good."
+
+> *senlan de pe si lu gen ka ninpan ge leran de cu.*
+
+"My friend gave food to their son."
+
+### Markers
+
+Before the predicate, in this order, all optional:
+
+| Marker | Iconeme | Meaning |
 |---|---|---|
-| Noun + adjective | N Adj | *fon ciam* "hot water" |
-| Verb + adverb | V Adv | *gar li* "see well" |
-| Noun + relative clause | N [il …] | *fonkeu il xu mi* "the river that I know" |
-| Possessed + possessor | N il N | *yamul il xu* "my language" |
+| *wa* | NOT | negation |
+| *lu* | BEFORE | past |
+| *wi* | NOW | present, emphatic |
+| *ne* | AFTER | future |
+| *ke* | CONTINUE | ongoing |
+| *pun* | BEGIN | starting to |
+| *yen* | END | finished |
+| *won* | AGAIN | again |
+| *yu* | POSSIBLE | can, may |
+| *gi* | NECESSARY | must |
 
-The particle *il* (BELONG) is a general-purpose attributive linker doing
-the work of genitive, relative-clause marker, and complementizer
-(similar to Mandarin 的 *de*). *il* is fixed by manual pin so this role
-is stable across re-seedings of the vocabulary.
+A marker is a marker only when another word of the predicate follows it;
+*cu si lu* on its own is "it is past".
 
-### Tense, aspect, mood (TAM)
-All optional. Particles before the verb. Default (unmarked) is
-present/neutral; context provides time when it matters. Particles use
-existing iconemes:
+> *pe si wa lu tin ka la.*
 
-| Function | Iconeme | Role |
-|---|---|---|
-| past | BEFORE | "did" |
-| future | AFTER | "will" |
-| progressive | CONTINUE | "is doing" |
-| inchoative | BEGIN | "starts to do" |
-| perfective | END | "has finished" |
-| iterative | AGAIN | "does again" |
-| potential | POSSIBLE | "can, may" |
-| deontic | NECESSARY | "must" |
-| conditional | IF | "would, if…" |
+"I didn't see you."
 
-Multiple particles stack; order matches scope.
+> *la si ne yu yunrun ka yamu.*
 
-### Negation
-Particle *ba* (FALSE) before whatever is negated:
-- *xu ba gar ku* — "I don't see you"
-- *xu gar ba ku* — "I see [something], not you"
+"You will be able to learn yamu."
 
-### Affirmation
-*ra* (TRUE) for emphasis: *xu ra gar ku* — "I do see you."
-Bare *ra* / *ba* = "yes" / "no" as one-word answers.
+### *de*: possession, description, clauses
+
+*de* attaches a word or a whole clause to the noun before it.
+
+> *gunca de pe si so.*
+
+"My house is big."
+
+**A clause after *de* runs to the next comma or the end of the
+sentence**, so a relative clause that is not last is closed with a
+comma.
+
+> *sen de pe si lu tin, si senrungen.*
+
+"The person I saw is a teacher."
+
+A clause after *ka de* is what was seen, said or known:
+
+> *pe si run ka de la si lu tin ka xiren.*
+
+"I know that you saw the river."
+
+### Openings
+
+A sentence may open with a prepositional phrase or a subordinate clause,
+closed by a comma.
+
+> *bin pungan, finra si lu fin ka li mu ka nu.*
+
+"In the beginning, God made the sky and the earth."
+
+> *fa xinan si rin, pe si wa ne bon ten gunca.*
+
+"If it rains, I will not go outside the house."
+
+The subordinators are *fa* (IF), *ye* (BECAUSE), and *gan de* (TIME
+OF) for "when": *gan de cu si xon, …* "when they came, …". "Before" and
+"after" are *lu de* and *ne de*.
 
 ### Questions
-Sentence-final particle *tu* (ASK) marks yes/no questions, word order
-unchanged. Content questions use derived question words formed by
-BASE + ASK as a single compound:
 
-| Question | Compound | Form |
-|---|---|---|
-| what | THING + ASK | *fertu* |
-| who | PERSON + ASK | *semtu* |
-| where | PLACE + ASK | *antu* |
-| when | TIME + ASK | *curtu* |
-| why | BECAUSE + ASK | *fetu* |
-| how | WAY + ASK | *lintu* |
+A yes/no question ends in *ce*; word order does not change.
 
-Question words sit in their natural slot — no fronting.
+> *la si tin ka pe ce?*
 
-### Pronouns
-Three base pronouns, pluralized with MANY:
+"Do you see me?"
 
-| | Singular | Plural |
-|---|---|---|
-| 1st | SELF | SELF MANY (we) |
-| 2nd | YOU | YOU MANY (you all) |
-| 3rd | THEY | THEY MANY (they) |
+A content question uses a question word (lexicon.md) in the place the
+answer would go.
 
-Pronouns are gender-neutral — there's no he/she split. When the gender
-of the referent matters, use a noun phrase instead: *semtan* "man,"
-*semdan* "woman," or a kinship term from lexicon.md. No formality
-distinction. No subject/object case (position determines role).
+> *la si ca bin gunce?*
 
-### Plural marking
-Optional particle MANY after the noun, only when number isn't clear from
-context. Default is unmarked. ONE before a noun marks explicit singular.
+"Where do you live?"
 
-### Conjunctions
+### Commands
 
-| Particle | Use |
-|---|---|
-| JOIN | and |
-| OR | or |
-| BUT | but |
+A command is a sentence with no subject: it starts at *si*.
 
-Used between the things they connect.
+> *si tin ka po!*
 
-### Subordination
-Clause-initial particles introduce subordinate clauses. Subordinators
-sit *before* the subject of their clause; this is what distinguishes
-them from the preverbal TAM particles that share a form, which sit
-*after* the subject and *before* the verb.
+"Look at this!"
 
-**Conditional and causal**
-- *im* (IF) for conditionals
-- *baim* (FALSE + IF) for negative conditionals — "unless"
-- *fe* (BECAUSE) for causal clauses
+> *si wa bon!*
 
-**Temporal** — the four TAM particles double as clause-initial
-subordinators when fronted before a subordinate subject:
-- *cur* (TIME) — "when"
-- *man* (CONTINUE) — "while"
-- *pu* (BEFORE) — "before"
-- *cu* (AFTER) — "after"
+"Don't go!"
 
-**Concessive**
-- *naim* (ALL + IF, "in every case, if") — "even if, although"
+### Coordination
 
-**Purpose**
-- *hil* (TOWARD) — "so that, in order to"
+*mu*, *xo* and *tu* join words, objects or sentences. A joined object
+keeps its *ka*.
 
-**Complement and relative**
-- *il* (BELONG) for relative clauses and complement clauses
+> *pe si nin ka ninpan mu ka xi.*
 
-Subordinate clauses are separated from the main clause by a comma when
-they precede it; the comma is optional when they follow. Examples in
-[examples.md](examples.md) sections 4–8 cover each form.
-
-### Imperatives
-Bare verb (no subject) = imperative: *gar!* "Look!"
-Negative imperative: *ba gar!* "Don't look!"
-Polite: prepend the addressee — *ku gar* "you (please) look."
-
-### Comparatives
-Use *il* as the comparison standard marker:
-- *X sil Y il Z* — "X is more Y than Z" (sil = MORE)
-
-### Existentials
-Single-argument BE-clause: *el fer ro* — "There is a problem." (lit.
-"bad thing is.")
-
-### Politeness
-Purely lexical. No grammatical honorifics. Politeness is conveyed by
-word choice, hedging, and modal verbs — additive, not inflectional.
+"I eat food and water."
 
 
 ---
 
-## 5. Sample sentences
+## 5. Numbers
 
-Using the current vocabulary (seed=42 in gen.py). BELONG (*il*) is
-pinned, so these examples stay stable across re-seedings; other
-iconemes may shift if the seed changes.
-
-| Meaning | yamul |
-|---|---|
-| I see you | *xu gar ku* |
-| You see me | *ku gar xu* |
-| Did you see me? | *ku gar xu tu* |
-| I don't see you | *xu ba gar ku* |
-| I will see you | *xu cu gar ku* |
-| The water is cold | *fon gao* |
-| I want water | *xu win fon* |
-| my language | *yamul il xu* |
-| this is a good language | *we ro yamul li* |
-| yamul is a language | *yamul ro yamul* |
-| I speak yamul | *xu bil yamul* |
-| If it rains, I won't go outside | *im fonyim, xu ba rehil xam* |
-| Where do you live? | *ku sim antu* |
-| I know that you saw the fire | *xu mi il ku pu gar xin* |
-
-
----
-
-## 6. Quick reference
-
-- **Phonemes:** 22 (5 vowels + 17 consonants); one letter ↔ one phoneme
-- **Stress:** penultimate, predictable
-- **Word order:** strict SVO, head-initial throughout
-- **Modification:** head N + modifier; *N il N* for genitive,
-  *N il [clause]* for relative clauses
-- **TAM:** preverbal particles (BEFORE, AFTER, CONTINUE, BEGIN, END,
-  AGAIN, POSSIBLE, NECESSARY, IF), all optional
-- **Negation:** *ba* before whatever is negated
-- **Questions:** sentence-final *tu* for yes/no; *base + tu* compound
-  for content questions, in situ
-- **Conjunctions:** *ul* (and), *sa* (or), *ko* (but), between connected
-  items
-- **Pronouns:** *xu* (I), *ku* (you), *su* (they); + *he* (MANY) for
-  plural
-- **No:** capitalization, grammatical gender, articles, agreement,
-  inflection, obligatory tense, obligatory plural, irregular forms
-- **Referential gender:** the MALE / FEMALE iconemes (*tan* / *dan*)
-  combine head-first with any noun where gender matters; unmodified is
-  the gender-neutral default
-- **Yes:** optional TAM particles, optional plural marker,
-  postpositional linkers, mandatory pronouns
+*me go lin se wan* are 1–5, *mun* is 10. Six to nine are five-plus
+compounds (*wanme* … *wanse*). A larger number is one compound: a digit
+before *mun* multiplies, one after it adds — *gomunlin* is 23, *munmun*
+is 100. A number modifying a noun is compounded into it (*sengo*, two
+people); an ordinal is the same compound (*teganme*, "day one", the
+first day).

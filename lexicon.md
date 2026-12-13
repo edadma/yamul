@@ -1,211 +1,102 @@
-# Lexicon — coined compounds
+# Lexicon — compound words
 
-A starter dictionary of multi-iconeme words. Every entry has been
-verified to round-trip through `gen.py`'s longest-match tokenizer:
-running `python3 gen.py tokenize <word>` on any form below decomposes
-back to the iconemes shown in its **Composition** column.
+Words built from more than one iconeme whose meaning has settled by use.
+The first iconeme is the head; each one after it narrows the word so far.
+`slate tools/yamul.sl check` verifies that every word below splits into
+exactly the iconemes its row names.
 
-This file is intended as the agreed stock of coinages — once a compound
-appears here, it shouldn't be re-coined ad hoc. New coinings can be
-proposed and verified with `python3 gen.py tokenize <candidate>`; if the
-parse matches the intended composition, add the entry under the right
-category.
+Any head-first compound can be made on the spot (*xipin*, WATER + COLD,
+"cold water"); the words listed here are the ones whose meaning is more
+than the sum of their parts, or that the grammar relies on.
 
-For the single-iconeme dictionary, see [iconemes.md](iconemes.md).
+For the iconemes themselves, see [iconemes.md](iconemes.md).
 
----
-
-## Sky, weather, celestial
+## The language
 
 | Word | Composition | Meaning |
 |---|---|---|
-| *kaecur* | BRIGHT + TIME | day |
-| *miulcur* | DARK + TIME | night |
-| *kaecurpe* | BRIGHT + TIME + BEGIN | morning |
-| *miulpe* | DARK + BEGIN | evening |
-| *kaecurcu* | BRIGHT + TIME + AFTER | tomorrow |
-| *kaecurpu* | BRIGHT + TIME + BEFORE | yesterday |
-| *kaetaor* | BRIGHT + EYE | sun |
-| *miultaor* | DARK + EYE | moon |
-| *kaeker* | BRIGHT + SMALL | star |
-| *ceimxim* | HIGH + AIR | sky |
-| *fonxim* | WATER + AIR | cloud |
-| *ximcom* | AIR + AWAY | wind |
-| *fonyim* | WATER + DOWN | rain |
-| *fongao* | WATER + COLD | snow |
-| *fonpeim* | WATER + HARD | ice |
-| *kaefer* | BRIGHT + THING | light |
-| *miulfim* | DARK + PART | shadow |
+| *yamu* | THINK + AND | language; the language yamu |
+| *bepan* | SAY + THING | word |
 
-## Land and water
+## Question words
 
 | Word | Composition | Meaning |
 |---|---|---|
-| *fonkeu* | WATER + PATH | river |
-| *fonyal* | WATER + STILL | lake |
-| *fonsul* | WATER + BIG | sea |
-| *bumceim* | EARTH + HIGH | mountain |
-| *bummoar* | EARTH + WIDE | field, plain |
-| *bumpeim* | EARTH + HARD | stone |
+| *pance* | THING + ASK | what |
+| *sence* | PERSON + ASK | who |
+| *gunce* | PLACE + ASK | where |
+| *gance* | TIME + ASK | when |
+| *yece* | BECAUSE + ASK | why |
+| *sunce* | WAY + ASK | how |
+| *pice* | MANY + ASK | how many |
 
-## Living things
-
-| Word | Composition | Meaning |
-|---|---|---|
-| *simfer* | LIVE + THING | animal |
-| *simximhil* | LIVE + AIR + TOWARD | bird |
-| *fonsim* | WATER + LIVE | fish |
-| *ceimsim* | HIGH + LIVE | tree |
-
-Note the head-first ordering on *fonsim* vs *simfon*: WATER + LIVE is
-"water-thing-that-lives" (fish), while LIVE + WATER is "life-water"
-(blood — see Body, below).
-
-## People and society
+## Numbers
 
 | Word | Composition | Meaning |
 |---|---|---|
-| *semker* | PERSON + SMALL | child |
-| *semli* | PERSON + GOOD | friend |
-| *semul* | PERSON + JOIN | family, bonded people |
-| *semhe* | PERSON + MANY | group, crowd |
-| *semceim* | PERSON + HIGH | leader |
-| *semha* | PERSON + OTHER | stranger |
-| *semyar* | PERSON + INSIDE | guest |
+| *wanme* | FIVE + ONE | six |
+| *wango* | FIVE + TWO | seven |
+| *wanlin* | FIVE + THREE | eight |
+| *wanse* | FIVE + FOUR | nine |
+| *gomun* | TWO + TEN | twenty |
+| *munmun* | TEN + TEN | hundred |
 
-## Gender and kinship
-
-yamul has no grammatical gender, but it can refer to gendered concepts
-via the MALE / FEMALE iconemes (*tan* / *dan*) used as head-first
-modifiers. The unmodified term is gender-neutral and is the default
-form — gender marking is only added when context calls for it.
+## People
 
 | Word | Composition | Meaning |
 |---|---|---|
-| *semtan* | PERSON + MALE | man |
-| *semdan* | PERSON + FEMALE | woman |
-| *semkertan* | PERSON + SMALL + MALE | boy |
-| *semkerdan* | PERSON + SMALL + FEMALE | girl |
-| *sempu* | PERSON + BEFORE | parent |
-| *semputan* | PERSON + BEFORE + MALE | father |
-| *sempudan* | PERSON + BEFORE + FEMALE | mother |
-| *semcu* | PERSON + AFTER | offspring |
-| *semcutan* | PERSON + AFTER + MALE | son |
-| *semcudan* | PERSON + AFTER + FEMALE | daughter |
-| *semme* | PERSON + SAME | sibling |
-| *semmetan* | PERSON + SAME + MALE | brother |
-| *semmedan* | PERSON + SAME + FEMALE | sister |
+| *senpi* | PERSON + MANY | people |
+| *senran* | PERSON + MALE | man |
+| *senwin* | PERSON + FEMALE | woman |
+| *senlan* | PERSON + LOVE | friend |
+| *feran* | PARENT + MALE | father |
+| *fewin* | PARENT + FEMALE | mother |
+| *leran* | CHILD + MALE | son |
+| *lewin* | CHILD + FEMALE | daughter |
+| *lewefe* | CHILD + SAME + PARENT | brother or sister |
+| *senrungen* | PERSON + KNOW + GIVE | teacher |
+| *finra* | MAKE + ALL | God, the maker of everything |
 
-The same MALE/FEMALE modifier composes onto any noun where gender
-matters — for example *simfer tan* "male animal," *simfer dan* "female
-animal" — but those needn't be lexicalized.
-
-## Body
+## Sky, time and weather
 
 | Word | Composition | Meaning |
 |---|---|---|
-| *denfer* | HEAR + THING | ear |
-| *loifer* | HEAD + THING | hair |
-| *foefim* | HAND + PART | finger |
-| *foetaul* | HAND + LONG | arm |
-| *xiltaul* | FOOT + LONG | leg |
-| *xamfim* | OUTSIDE + PART | skin |
-| *ceimfim* | HIGH + PART | face, surface |
-| *peimyar* | HARD + INSIDE | bone |
-| *simfon* | LIVE + WATER | blood |
-| *simxim* | LIVE + AIR | breath |
+| *tegan* | BRIGHT + TIME | day |
+| *kongan* | DARK + TIME | night |
+| *tepun* | BRIGHT + BEGIN | morning |
+| *konpun* | DARK + BEGIN | evening |
+| *teganne* | BRIGHT + TIME + AFTER | tomorrow |
+| *teganlu* | BRIGHT + TIME + BEFORE | yesterday |
+| *pungan* | BEGIN + TIME | the beginning |
+| *tepon* | BRIGHT + EYE | sun |
+| *konpon* | DARK + EYE | moon |
+| *tefun* | BRIGHT + SMALL | star |
+| *tepan* | BRIGHT + THING | light |
+| *xinan* | WATER + DOWN | rain |
 
-## Dwelling and path
-
-| Word | Composition | Meaning |
-|---|---|---|
-| *bumyar* | EARTH + INSIDE | house |
-| *keuyar* | PATH + INSIDE | door |
-| *keutaul* | PATH + LONG | road |
-
-## Action and motion
+## The world
 
 | Word | Composition | Meaning |
 |---|---|---|
-| *rehil* | DO + TOWARD | go, walk |
-| *gaimhil* | STRONG + TOWARD | run |
-| *yalxim* | STILL + AIR | hover, float |
-| *yimyal* | DOWN + STILL | sit |
-| *yalrar* | STILL + UP | stand |
-| *yalman* | STILL + CONTINUE | sleep |
-| *yalyam* | STILL + THINK | dream |
-| *pegar* | BEGIN + SEE | wake |
-| *nerxuim* | TAKE + MOUTH | eat |
-| *fonner* | WATER + TAKE | drink |
-| *yimre* | DOWN + DO | fall |
-| *rarre* | UP + DO | rise |
-| *reman* | DO + CONTINUE | work |
-| *kamfer* | MAKE + THING | build, construct |
-| *kambil* | MAKE + SAY | write |
-| *garbil* | SEE + SAY | read |
+| *xiren* | WATER + PATH | river |
+| *xiso* | WATER + BIG | sea; the deep |
+| *xison* | WATER + FIRE | strong drink |
+| *gaso* | PLANT + BIG | tree |
+| *gaxa* | PLANT + BEAUTIFUL | flower |
+| *ginxi* | ANIMAL + WATER | fish |
+| *ginli* | ANIMAL + SKY | bird |
+| *nenca* | AIR + LIVE | breath of life; spirit |
+| *gunca* | PLACE + LIVE | home, house |
+| *ninpan* | EAT + THING | food |
 
-The motion pair *yimre* / *rarre* is direction-first: putting *re* (DO)
-first would form *reyim* / *rerar*, and *rerar* in particular fails to
-parse — longest-match greedily takes *rer* (GIVE), stranding *ar*. The
-direction-first ordering is the one that survives the tokenizer.
-
-## Objects
+## Actions and states
 
 | Word | Composition | Meaning |
 |---|---|---|
-| *xuimfer* | MOUTH + THING | food |
-| *foefer* | HAND + THING | tool |
-
-## Mind and feeling
-
-| Word | Composition | Meaning |
-|---|---|---|
-| *yamfer* | THINK + THING | idea |
-| *yamrer* | THINK + GIVE | message |
-| *yamyar* | THINK + INSIDE | consider, ponder |
-| *garmi* | SEE + KNOW | recognize |
-| *tulman* | WEAK + CONTINUE | tired |
-| *rowa* | BE + WITH | have |
-| *bilfer* | SAY + THING | word |
-| *biltu* | SAY + ASK | question |
-| *bilman* | SAY + CONTINUE | story |
-| *bilba* | SAY + FALSE | lie |
-| *winyo* | WANT + POSSIBLE | hope |
-| *deltiar* | FEEL + HARM | fear |
-| *delxin* | FEEL + FIRE | anger |
-| *delli* | FEEL + GOOD | joy |
-| *delul* | FEEL + JOIN | love |
-| *yalli* | STILL + GOOD | peace |
-| *tiaryo* | HARM + POSSIBLE | dangerous |
-
-## Religion and cosmology
-
-| Word | Composition | Meaning |
-|---|---|---|
-| *kamna* | MAKE + ALL | God, creator-of-all |
-| *pecur* | BEGIN + TIME | the beginning |
-
-
-## Quantity, time, and place expressions
-
-| Word | Composition | Meaning |
-|---|---|---|
-| *nacur* | ALL + TIME | always |
-| *lecur* | NONE + TIME | never |
-| *tocur* | LESS + TIME | sometimes |
-| *hecur* | MANY + TIME | often |
-| *nayeor* | ALL + AROUND | everywhere |
-| *toan* | LESS + PLACE | somewhere |
-| *lean* | NONE + PLACE | nowhere |
-| *nafer* | ALL + THING | everything |
-| *tofer* | LESS + THING | something |
-| *lefer* | NONE + THING | nothing |
-| *nasem* | ALL + PERSON | everyone |
-| *tosem* | LESS + PERSON | someone |
-| *lesem* | NONE + PERSON | no one |
-
-There's no direct ALL + PLACE compound: *naan* (NA + AN) would
-concatenate two /a/ vowels across the iconeme boundary, which the
-phonology doesn't admit, and reversing the order to *anna* gives a
-geminate /nn/, which is also excluded. *nayeor* (ALL + AROUND) covers
-the intended meaning without that collision.
+| *yunrun* | TAKE + KNOW | learn |
+| *genrun* | GIVE + KNOW | teach |
+| *sawa* | REMEMBER + NOT | forget |
+| *sinxan* | STILL + UP | hover |
+| *xinwa* | FORM + NOT | formless |
+| *yogan* | GOOD + TIME | hello, goodbye |
+| *yogen* | GOOD + GIVE | thank you |

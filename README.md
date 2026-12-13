@@ -1,28 +1,40 @@
 # yamul
 
-A constructed natural language. In English the name is a backronym
-for **y**et **a**nother **m**ade-**u**p **l**anguage; in yamul itself
-it parses as *yam* + *ul* = THINK + JOIN = "thoughts joined" and is
-the language's own word for *language*.
+A constructed language. In English the name is a backronym for **y**et
+**a**nother **m**ade-**u**p **l**anguage; the language calls itself
+*yamu* — *ya* + *mu*, THINK + AND, "thoughts joined" — which is also its
+word for *language*.
 
-yamul is built around **iconemes** — short phoneme sequences carrying
-a vague semantic hue, combined head-first into compound words. Each
-phoneme has a sound-symbolic weight on the bouba/kiki axis, so WATER
-ends up feeling watery (*fon*), FIRE feels fiery (*xin*), and so on.
+Its whole vocabulary is built from about 135 **iconemes**: one-syllable
+units with broad meanings (*xi* WATER, *tin* SEE, *pun* BEGIN) combined
+head-first into words (*xiren*, WATER + PATH, "river"). Every iconeme is
+one CV or CVn syllable and every word is stressed on its first syllable,
+so anything heard or written splits into words and iconemes in exactly
+one way.
+
+> *bin pungan, finra si lu fin ka li mu ka nu.*
+>
+> In the beginning, God made the sky and the earth.
 
 ## Files
 
-- **[design.md](design.md)** — design philosophy, iconeme system,
-  sound-symbolic palette, open issues
-- **[grammar.md](grammar.md)** — phonology, writing system, sentence
-  grammar, sample sentences
-- **[iconemes.md](iconemes.md)** — single-iconeme dictionary
-- **[lexicon.md](lexicon.md)** — compound-word dictionary, all
-  tokenizer-verified
-- **[examples.md](examples.md)** — sentence catalogue organised by
-  grammatical device, plus proposed subordinator extensions
-- **[genesis.md](genesis.md)** — Genesis 1:1–5 in yamul, with
-  commentary on what each verse forced the language to invent
-- **[gen.py](gen.py)** — generates iconemes.md from a pinned data
-  table, and exposes `python3 gen.py tokenize <word>` for verifying
-  new coinings under longest-match parsing
+- **[design.md](design.md)** — why the language is shaped this way, and
+  open issues
+- **[grammar.md](grammar.md)** — sounds, writing, words, sentences,
+  numbers
+- **[iconemes.md](iconemes.md)** — the iconeme dictionary (generated)
+- **[lexicon.md](lexicon.md)** — compound words in settled use
+- **[genesis.md](genesis.md)** — Genesis 1:1–5, with notes
+- **[concepts.txt](concepts.txt)** — the concept list the iconemes are
+  assigned from
+
+## Tooling
+
+`tools/yamul.sl` is written in [slate](https://slatelang.dev). Run it
+from the repository root:
+
+```
+slate tools/yamul.sl gen              assign forms, write iconemes.md
+slate tools/yamul.sl split WORD...    split and gloss words
+slate tools/yamul.sl check            verify lexicon.md, grammar.md, genesis.md
+```
