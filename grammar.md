@@ -168,17 +168,17 @@ To describe a named thing, attach the name with *po*:
 [opening ,]  SUBJECT  hi  [markers]  PREDICATE  [za OBJECT]...  [PREPOSITION OBJECT]...
 ```
 
-- **The subject** is one word, optionally followed by a *po* word or a
-  *je* clause. It
-  ends at *hi*, which is always present — after a pronoun too.
+- **The subject** is a noun phrase (below): one word, which may be
+  followed by *po* words and a *je* clause. It ends at *hi*, which is
+  always present — after a pronoun too.
 - **The predicate** is one word: a verb, a quality or a noun. There is
   no "to be": *tol hi cenyo* is "the water is cold" and *vo hi zul* "they
   are a person".
-- **Each direct object** is introduced by *za*.
+- **Each direct object** is introduced by *za* and is a noun phrase.
 - **A prepositional phrase** is two bare words in a row after the
   predicate or an object: the first is the relation (*yun* INSIDE,
   *min* TOWARD, *gu* AWAY, *fu* WITH, *bal* UP, …), the second its
-  object.
+  object, which is a noun phrase.
 
 Because modifiers are compounded, every word after *hi* is a marker, the
 predicate, *za*, an object, a relation, *po* or *je* — and its position
@@ -256,6 +256,35 @@ After *za*, a *je* clause is what was seen, said or known:
 > *le hi sin za je tu hi gi don za tolden.*
 
 "I know that you saw the river."
+
+### The noun phrase
+
+A subject, an object, and the object of a relation are all **noun
+phrases**, built in this order:
+
+```
+HEAD  [po WORD]...  [je CLAUSE ,]
+```
+
+- **The head** is one word, with its modifiers compounded in.
+- **Each *po* word attaches to the word just before it**, so a chain
+  of *po* reads outward: *hanjil po zullul po le* is "the house of the
+  friend of me", my friend's house.
+- **A *je* clause comes last and describes the head**, however many
+  *po* words came between. A comma closes it unless the sentence ends
+  there.
+
+> *hanjilyol po zullul po le je le hi gi sal, hi xun.*
+
+"My friend's big house, which I built, is good."
+
+A *je* clause cannot describe a *po* word inside the phrase. "The house
+of the friend I saw" is said with the clause moved onto a head of its
+own:
+
+> *zullul je le hi gi don, hi von za hanjil.*
+
+"The friend I saw has a house."
 
 ### Openings
 
