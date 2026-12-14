@@ -122,7 +122,8 @@ A few iconemes standing alone are grammar rather than content:
 |---|---|---|
 | *si* | PRED | ends the subject, begins the predicate |
 | *ka* | OBJ | introduces a direct object |
-| *de* | OF | attaches a phrase or clause to a noun |
+| *de* | OF | attaches a word to the noun before it |
+| *mi* | CLAUSE | attaches a clause to the word before it |
 | *mu* | AND | and |
 | *xo* | OR | or |
 | *tu* | BUT | but |
@@ -165,7 +166,8 @@ To describe a named thing, attach the name with *de*:
 [opening ,]  SUBJECT  si  [markers]  PREDICATE  [ka OBJECT]...  [PREPOSITION OBJECT]...
 ```
 
-- **The subject** is one word, optionally followed by *de* phrases. It
+- **The subject** is one word, optionally followed by a *de* word or a
+  *mi* clause. It
   ends at *si*, which is always present — after a pronoun too.
 - **The predicate** is one word: a verb, a quality or a noun. There is
   no "to be": *xi si pin* is "the water is cold" and *cu si sen* "they
@@ -177,8 +179,8 @@ To describe a named thing, attach the name with *de*:
   object.
 
 Because modifiers are compounded, every word after *si* is a marker, the
-predicate, *ka*, an object, a relation or *de* — and its position says
-which.
+predicate, *ka*, an object, a relation, *de* or *mi* — and its position
+says which.
 
 > *pe si tin ka la.*
 
@@ -220,25 +222,27 @@ A marker is a marker only when another word of the predicate follows it;
 
 "You will be able to learn yamu."
 
-### *de*: possession, description, clauses
+### *de* attaches a word, *mi* a clause
 
-*de* attaches a word or a whole clause to the noun before it.
+**_de_ attaches one word** — possession or description — to the noun
+before it:
 
 > *gunca de pe si so.*
 
 "My house is big."
 
-**A clause after *de* runs to the next comma or the end of the
-sentence**, so a relative clause that is not last is closed with a
-comma.
+**_mi_ attaches a whole clause**, so the listener knows a clause is
+coming as soon as it is heard. **The clause runs to the next comma (a
+pause, in speech) or the end of the sentence**, so a *mi* clause that is
+not last is closed with a comma.
 
-> *sen de pe si lu tin, si senrungen.*
+> *sen mi pe si lu tin, si senrungen.*
 
 "The person I saw is a teacher."
 
-A clause after *ka de* is what was seen, said or known:
+After *ka*, a *mi* clause is what was seen, said or known:
 
-> *pe si run ka de la si lu tin ka xiren.*
+> *pe si run ka mi la si lu tin ka xiren.*
 
 "I know that you saw the river."
 
@@ -255,9 +259,9 @@ closed by a comma.
 
 "If it rains, I will not go outside the house."
 
-The subordinators are *fa* (IF), *ye* (BECAUSE), and *gan de* (TIME
-OF) for "when": *gan de cu si xon, …* "when they came, …". "Before" and
-"after" are *lu de* and *ne de*.
+The subordinators are *fa* (IF), *ye* (BECAUSE), and *gan mi* (the
+time that) for "when": *gan mi cu si xon, …* "when they came, …".
+"Before" and "after" are *lu mi* and *ne mi*.
 
 ### Questions
 

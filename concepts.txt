@@ -154,3 +154,4 @@ STILL     3 qual    still, calm, unmoving
 
 // added after the first assignment
 NAMED     1 gram    the next word is a proper name, not iconemes
+CLAUSE    1 gram    attaches a clause: "that", "who", "which"; runs to the next comma

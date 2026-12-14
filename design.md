@@ -68,8 +68,8 @@ Hungarian all use fixed initial stress for this.
 ## 2. Phrases are parsed by position
 
 **Every modifier is compounded into the word it modifies**, so a phrase
-is one word plus optional *de* attachments. That lets a sentence be
-read by position alone:
+is one word plus an optional *de* word (possession, description) or
+*mi* clause. That lets a sentence be read by position alone:
 
 - the subject ends at the particle *si*, which is never dropped;
 - the predicate is the first word after *si* and any markers;
@@ -81,6 +81,13 @@ person sees" or "the person is good at seeing" — free-standing
 modifiers and verbs made sentences ambiguous in a way stress cannot fix.
 *si* and *ka* cost one short syllable each and remove that ambiguity
 everywhere. Toki Pona's *li* and *e* do the same job.
+
+**A word and a clause are attached by different particles** — *de* and
+*mi* — so the listener knows which is coming from the particle itself.
+With one particle for both, *sen de pe si lu tin, si senrungen* ("the
+person I saw is a teacher") reveals that *de* took a clause only at the
+second *si*, and everything before it has to be held in suspense. A
+clause runs to the next comma, which speech gives as a pause.
 
 
 ### Names are marked, not respelled
@@ -145,12 +152,8 @@ are the ones that should sound least alike.
 
 ## 5. Open issues
 
-1. **Relative clauses in the subject** need the reader to find the
-   closing comma before knowing whether *de* took a word or a clause.
-   Unambiguous, but it requires looking ahead; a clause-opening particle
-   distinct from *de* would remove that.
-2. **The vocabulary is a first cut.** 136 of 156 forms are used. The
+1. **The vocabulary is a first cut.** 137 of 156 forms are used. The
    concept list needs testing against more connected text before it
    grows; anything added should earn its place by turning up in several
    texts as a compound that does not work.
-3. **A jussive** ("let there be") is carried by *!* for now.
+2. **A jussive** ("let there be") is carried by *!* for now.

@@ -62,11 +62,11 @@ And God said, "Let there be light," and there was light.
 And God saw the light, that it was good. And God divided the light
 from the darkness.
 
-> *mu finra si lu tin ka de tepan si yo.*
+> *mu finra si lu tin ka mi tepan si yo.*
 
 > *mu finra si lu xun ka tepan fi kon.*
 
-- *tin ka de …* — "saw that …": a clause as the object.
+- *tin ka mi …* — "saw that …": a clause as the object.
 - *xun ka tepan fi kon* — PART (divide) the light, AWAY (from) the
   darkness.
 
