@@ -55,16 +55,16 @@ and starts the next syllable when one does.
 |---|---|---|
 | *yamul* | ya-mul | THINK + AND — "language" |
 | *yamulta* | ya-mul-ta | THINK + AND + ONE |
-| *yamuta* | ya-mu-ta | THINK + HAND + ONE — a different word |
-| *sawonra* | sa-won-ra | BRIGHT + TIME + AFTER — "tomorrow" |
+| *yalanta* | ya-mu-ta | THINK + HAND + ONE — a different word |
+| *wonsara* | won-sa-ra | TIME + BRIGHT + AFTER — "tomorrow" |
 
 `slate tools/yamul.sl split WORD` does this mechanically.
 
 ### Final *n* and *l*
 
 A final *n* takes the place of the consonant after it: it is said *m*
-before *p b m* and *ng* before *k g*, and written *n* always (*tenpil*,
-"food", is said "tempil"). A final *n* before *n*, or *l* before *l*,
+before *p b m* and *ng* before *k g*, and written *n* always (*hanko*,
+"temple", is said "hangko"). A final *n* before *n*, or *l* before *l*,
 is held: *zullul* (friend) is "zul-lul", not "zulul".
 
 ### Stress
@@ -103,18 +103,18 @@ and each one after it narrows the word so far.
 |---|---|---|
 | *toldin* | WATER + FIRE | strong drink — water with fire in it |
 | *dintol* | FIRE + WATER | — fire with water in it |
-| *tolpen* | WATER + PATH | river |
+| *tolden* | WATER + PATH | river |
 | *zulsingol* | PERSON + KNOW + GIVE | teacher |
 
 **Every modifier is compounded into the word it modifies.** "Cold water"
-is *tolpon*, "a good person" *zulxun*, "two people" *zulzi*, "we" *lebu*
+is *tolcenyo*, "a good person" *zulxun*, "two people" *zulzi*, "we" *lebu*
 (SELF + MANY), "see clearly" *donsa*. There are no free-standing
 adjectives or adverbs, which is what lets a sentence be parsed by
 counting words (§4). Compounds past three iconemes read badly; use *po*
 instead.
 
-A compound's meaning is settled by use, not by arithmetic: *sawol*
-(BRIGHT + EYE) is the sun, not every bright eye. The ones in use are in
+A compound's meaning is settled by use, not by arithmetic: *wolsa*
+(EYE + BRIGHT) is the sun, not every bright eye. The ones in use are in
 [lexicon.md](lexicon.md); new ones are coined freely.
 
 ### Particles
@@ -153,7 +153,7 @@ with stress on its first syllable like every word. A *q* is written
 
 To describe a named thing, attach the name with *po*:
 
-> *zul po wi maria hi gi cin.*
+> *zul po wi maria hi gi lillo.*
 
 "The person Maria came."
 
@@ -172,12 +172,12 @@ To describe a named thing, attach the name with *po*:
   *je* clause. It
   ends at *hi*, which is always present — after a pronoun too.
 - **The predicate** is one word: a verb, a quality or a noun. There is
-  no "to be": *tol hi pon* is "the water is cold" and *vo hi zul* "they
+  no "to be": *tol hi cenyo* is "the water is cold" and *vo hi zul* "they
   are a person".
 - **Each direct object** is introduced by *za*.
 - **A prepositional phrase** is two bare words in a row after the
   predicate or an object: the first is the relation (*yun* INSIDE,
-  *hu* TOWARD, *gu* AWAY, *fu* WITH, *bal* UP, …), the second its
+  *min* TOWARD, *gu* AWAY, *fu* WITH, *bal* UP, …), the second its
   object.
 
 Because modifiers are compounded, every word after *hi* is a marker, the
@@ -188,11 +188,11 @@ says which.
 
 "I see you."
 
-> *tolpon hi xun.*
+> *tolcenyo hi xun.*
 
 "Cold water is good."
 
-> *zullul po le hi gi gol za tenpil hu niro po vo.*
+> *zullul po le hi gi gol za pilten min zulrunma po vo.*
 
 "My friend gave food to their son."
 
@@ -244,7 +244,7 @@ not last is closed with a comma.
 
 After *za*, a *je* clause is what was seen, said or known:
 
-> *le hi sin za je tu hi gi don za tolpen.*
+> *le hi sin za je tu hi gi don za tolden.*
 
 "I know that you saw the river."
 
@@ -253,16 +253,16 @@ After *za*, a *je* clause is what was seen, said or known:
 A sentence may open with a prepositional phrase or a subordinate clause,
 closed by a comma.
 
-> *yun xelwon, salce hi gi sal za na mul za jon.*
+> *yun xelwon, salce hi gi sal za zelbal mul za jon.*
 
 "In the beginning, God made the sky and the earth."
 
-> *fa tolcol hi can, le hi yo ra lil min hanjil.*
+> *fa tolcol hi can, le hi yo ra lil yunyo hanjil.*
 
 "If it rains, I will not go outside the house."
 
 The subordinators are *fa* (IF), *me* (BECAUSE), and *won je* (the
-time that) for "when": *won je vo hi cin, …* "when they came, …".
+time that) for "when": *won je vo hi lillo, …* "when they came, …".
 "Before" and "after" are *gi je* and *ra je*.
 
 ### Questions
@@ -297,7 +297,7 @@ A command is a sentence with no subject: it starts at *hi*.
 *mul*, *cu* and *wa* join words, objects or sentences. A joined object
 keeps its *za*.
 
-> *le hi ten za tenpil mul za tol.*
+> *le hi ten za pilten mul za tol.*
 
 "I eat food and water."
 
@@ -310,5 +310,5 @@ keeps its *za*.
 compounds (*fonta* … *fonkin*). A larger number is one compound: a digit
 before *man* multiplies, one after it adds — *zimanrol* is 23, *manman*
 is 100. A number modifying a noun is compounded into it (*zulzi*, two
-people); an ordinal is the same compound (*sawonta*, "day one", the
+people); an ordinal is the same compound (*wonsata*, "day one", the
 first day).

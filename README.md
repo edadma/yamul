@@ -5,14 +5,14 @@ A constructed language. In English the name is a backronym for **y**et
 *yamul* — *ya* + *mul*, THINK + AND, "thoughts joined" — which is also its
 word for *language*.
 
-Its whole vocabulary is built from about 135 **iconemes**: one-syllable
+Its whole vocabulary is built from about 130 **iconemes**: one-syllable
 units with broad meanings (*tol* WATER, *don* SEE, *xel* BEGIN) combined
-head-first into words (*tolpen*, WATER + PATH, "river"). Every iconeme is
+head-first into words (*tolden*, WATER + PATH, "river"). Every iconeme is
 one CV, CVn or CVl syllable and every word is stressed on its first syllable,
 so anything heard or written splits into words and iconemes in exactly
 one way.
 
-> *yun xelwon, salce hi gi sal za na mul za jon.*
+> *yun xelwon, salce hi gi sal za zelbal mul za jon.*
 >
 > In the beginning, God made the sky and the earth.
 
@@ -42,4 +42,6 @@ slate tools/yamul.sl respell OLD FILE...
                                       after the forms change, rewrite the
                                       yamul words in FILEs from OLD (a copy
                                       of the previous iconemes.md)
+slate tools/yamul.sl relex            spell every lexicon word from the
+                                      composition its row names
 ```

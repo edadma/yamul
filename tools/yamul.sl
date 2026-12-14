@@ -10,7 +10,11 @@
 //   slate tools/yamul.sl respell OLD FILE...
 //                                         rewrite the yamu words in FILEs from
 //                                         the forms in OLD (an earlier
-//                                         iconemes.md) to the current ones
+//                                         iconemes.md) to the current ones;
+//                                         a retired concept is spelled as
+//                                         its parts
+//   slate tools/yamul.sl relex            respell every lexicon word from
+//                                         the composition its row names
 //
 // Run from the repository root.
 
@@ -122,7 +126,7 @@ loadConcepts()
     for line in text.value.split("\n")
         val t = line.trim()
 
-        if t == "" || t.startsWith("//") then continue
+        if t == "" || t.startsWith("//") || t.startsWith("~") then continue
 
         val words = filter(t.split(" "), _ != "")
         var pin = null
@@ -135,6 +139,25 @@ loadConcepts()
         out.push({ name: words[0], tier: number(words[1]), group: words[2], pin, gloss: rest.join(" ") })
 
     out
+
+// The retired concepts in concepts.txt (`~NAME PART PART...`): each maps to
+// the iconemes it is now a compound of.
+loadRetired()
+    val retired = Map()
+    val text = readFileSync("concepts.txt")
+
+    if !text.ok then return retired
+
+    for line in text.value.split("\n")
+        val t = line.trim()
+
+        if !t.startsWith("~") then continue
+
+        val words = filter(t[1..].split(" "), _ != "")
+
+        retired.set(words[0], words.slice(1))
+
+    retired
 
 // A deterministic scramble, so that ties are not broken alphabetically and
 // the same file always gives the same forms.
@@ -383,10 +406,14 @@ respell(oldTable, file)
         print(s"${file}: ${text.error}")
         return 0
 
-    val current = Map()
+    val current = formsByConcept()
+    val retired = loadRetired()
 
-    for [form, name] in loadTable()
-        current.set(name, form)
+    // A retired concept is spelled as the iconemes it is a compound of.
+    spell(n) =
+        if current.has(n) then current.get(n)
+        else if retired.has(n) then map(retired.get(n), spell).join("")
+        else s"<${n}?>"
 
     val pieces = text.value.replaceAll("**", "\u{1}").split("*")
     val changes = Set()
@@ -409,7 +436,7 @@ respell(oldTable, file)
                 out += word
                 nameNext = false
             else
-                val respelled = map(g.value.names, n -> current.get(n)).join("")
+                val respelled = map(g.value.names, spell).join("")
 
                 if respelled != word then changes.add(s"${word} → ${respelled}")
 
@@ -435,10 +462,56 @@ respell(oldTable, file)
 
     changes.size
 
+formsByConcept()
+    val out = Map()
+
+    for [form, name] in loadTable()
+        out.set(name, form)
+
+    out
+
+// Rebuilds the word in every lexicon row from the composition the row
+// names, so a row can be written as concepts alone and spelled by the tool.
+relex()
+    val text = readFileSync("lexicon.md")
+
+    if !text.ok
+        print("lexicon.md:", text.error)
+        exit(1)
+
+    val current = formsByConcept()
+    val lines = text.value.split("\n")
+    var changed = 0
+    var unknown = 0
+
+    for [i, line] in lines.entries()
+        if !line.startsWith("| *") then continue
+
+        val cells = line.split("|")
+        val parts = map(cells[2].split("+"), _.trim())
+        val missing = filter(parts, p -> !current.has(p))
+
+        if missing.length > 0
+            print(s"lexicon.md: ${cells[1].trim()} names ${missing.join(", ")}, which is no iconeme")
+            unknown += 1
+            continue
+
+        val word = s" *${map(parts, p -> current.get(p)).join("")}* "
+
+        if word != cells[1]
+            cells[1] = word
+            lines[i] = cells.join("|")
+            changed += 1
+
+    writeFileSync("lexicon.md", lines.join("\n"))
+    print(s"lexicon.md: ${changed} words respelled")
+
+    if unknown > 0 then exit(1)
+
 // ---------------------------------------------------------------- commands
 
 if args.length == 0
-    print("usage: slate tools/yamul.sl gen | split WORD... | check [FILE...] | respell OLD-ICONEMES FILE...")
+    print("usage: slate tools/yamul.sl gen | split WORD... | check [FILE...] | respell OLD-ICONEMES FILE... | relex")
     exit(2)
 
 args[0] match
@@ -467,6 +540,7 @@ args[0] match
             exit(1)
 
         print("all clear")
+    "relex" -> relex()
     "respell" ->
         val old = loadTable(args[1])
 

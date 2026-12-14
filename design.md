@@ -1,7 +1,7 @@
 # yamul — design
 
 yamul is a constructed language whose whole vocabulary is built from
-about 135 **iconemes**: one-syllable units with broad meanings, such as
+about 130 **iconemes**: one-syllable units with broad meanings, such as
 WATER, SEE, BEGIN, combined head-first into words. In English the name
 is a backronym for "yet another made-up language"; in yamul it is
 *ya* + *mul*, THINK + AND, "thoughts joined", and is the language's word
@@ -101,8 +101,8 @@ A foreign name spelled in iconeme syllables would be heard as a compound:
 which tells the listener not to split the next word. Because nothing
 splits it, a name needs only yamul's sounds, not its syllable rules —
 *wi adam*, *wi maria* — and names keep close to their own languages
-instead of being forced into CV shapes. *xon* (NAME) could not do this
-job: it is a verb, and *za xon …* would be ambiguous between "the name
+instead of being forced into CV shapes. *xal* (NAME) could not do this
+job: it is a verb, and *za xal …* would be ambiguous between "the name
 …" and an object.
 
 
@@ -142,7 +142,13 @@ are the ones that should sound least alike.
 
 - **Iconemes with broad meanings, combined head-first.** A compound's
   meaning is settled by use, not by adding up its parts, as with
-  Chinese compounds: *sawol* (BRIGHT + EYE) is the sun.
+  Chinese compounds: *wolsa* (EYE + BRIGHT) is the sun.
+- **An iconeme is a general, basic concept, and nothing else is.** A
+  concept that can be said as a compound of iconemes is a compound: cold
+  is HOT + NOT, die is LIVE + END, child is PERSON + NEW. Opposites are
+  mostly built with NOT. An iconeme can still stand alone as a word.
+  `concepts.txt` lists the concepts retired on this ground with their
+  compounds.
 - **No inflection, no gender, no articles, no agreement**; tense and
   number are optional.
 - **A pictographic script remains a goal:** one glyph per iconeme, a
@@ -156,8 +162,7 @@ are the ones that should sound least alike.
 
 ## 5. Open issues
 
-1. **The vocabulary is a first cut.** 137 of 294 forms are used, so
-   there is room to grow; the concept list needs testing against more
-   connected text to find what is missing. A concept earns its place by
-   turning up in several texts as a compound that does not work.
+1. **The vocabulary grows from text.** 130 of 294 forms are used. More
+   connected text will show what is missing; a concept earns an iconeme
+   only when no compound of the existing ones says it.
 2. **A jussive** ("let there be") is carried by *!* for now.
