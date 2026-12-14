@@ -136,7 +136,13 @@ loadConcepts()
             pin = rest[0][1..]
             rest = rest.slice(1)
 
-        out.push({ name: words[0], tier: number(words[1]), group: words[2], pin, gloss: rest.join(" ") })
+        val tier = integer(words[1])
+
+        if tier == null
+            stderr(s"${words[0]}: tier `${words[1]}` is not an integer\n")
+            exit(1)
+
+        out.push({ name: words[0], tier, group: words[2], pin, gloss: rest.join(" ") })
 
     out
 
