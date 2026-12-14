@@ -46,11 +46,12 @@ face of the deep, and the Spirit of God was hovering over the waters.
 
 And God said, "Let there be light," and there was light.
 
-> *mul salce hi gi be: sapil hi can!*
+> *mul salce hi gi be: sa hi can!*
 
-> *mul sapil hi gi can.*
+> *mul sa hi gi can.*
 
-- A statement ending in *!* is a wish or a decree: *sapil hi can!*,
+- *sa* — BRIGHT standing alone as a word: "light".
+- A statement ending in *!* is a wish or a decree: *sa hi can!*,
   "light, exist!".
 
 
@@ -61,12 +62,12 @@ And God said, "Let there be light," and there was light.
 And God saw the light, that it was good. And God divided the light
 from the darkness.
 
-> *mul salce hi gi don za je sapil hi xun.*
+> *mul salce hi gi don za je sa hi xun.*
 
-> *mul salce hi gi ren za sapil gu sayo.*
+> *mul salce hi gi ren za sa gu sayo.*
 
 - *don za je …* — "saw that …": a clause as the object.
-- *ren za sapil gu sayo* — PART (divide) the light, AWAY (from) the
+- *ren za sa gu sayo* — PART (divide) the light, AWAY (from) the
   darkness.
 
 
@@ -77,7 +78,7 @@ from the darkness.
 And God called the light Day, and the darkness he called Night. And
 there was evening and there was morning, the first day.
 
-> *mul salce hi gi xal za sapil min wonsa, mul vo hi gi xal za sayo min wonsayo.*
+> *mul salce hi gi xal za sa min wonsa, mul vo hi gi xal za sayo min wonsayo.*
 
 > *mul wonsajul hi gi can, mul wonsaxel hi gi can: wonsata.*
 

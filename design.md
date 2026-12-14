@@ -146,7 +146,11 @@ are the ones that should sound least alike.
 - **An iconeme is a general, basic concept, and nothing else is.** A
   concept that can be said as a compound of iconemes is a compound: cold
   is HOT + NOT, die is LIVE + END, child is PERSON + NEW. Opposites are
-  mostly built with NOT. An iconeme can still stand alone as a word.
+  mostly built with NOT.
+- **An iconeme has a broad, abstract sense in compounds and a common,
+  specific meaning as a word on its own.** BRIGHT is brightness in
+  *wonsa* (TIME + BRIGHT, "day"), and the word *sa* alone is "light".
+  The specific meanings are listed in [lexicon.md](lexicon.md).
   `concepts.txt` lists the concepts retired on this ground with their
   compounds.
 - **No inflection, no gender, no articles, no agreement**; tense and
