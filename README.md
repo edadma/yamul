@@ -2,17 +2,17 @@
 
 A constructed language. In English the name is a backronym for **y**et
 **a**nother **m**ade-**u**p **l**anguage; the language calls itself
-*yamu* — *ya* + *mu*, THINK + AND, "thoughts joined" — which is also its
+*yamul* — *ya* + *mul*, THINK + AND, "thoughts joined" — which is also its
 word for *language*.
 
 Its whole vocabulary is built from about 135 **iconemes**: one-syllable
-units with broad meanings (*xi* WATER, *tin* SEE, *pun* BEGIN) combined
-head-first into words (*xiren*, WATER + PATH, "river"). Every iconeme is
-one CV or CVn syllable and every word is stressed on its first syllable,
+units with broad meanings (*tol* WATER, *don* SEE, *xel* BEGIN) combined
+head-first into words (*tolpen*, WATER + PATH, "river"). Every iconeme is
+one CV, CVn or CVl syllable and every word is stressed on its first syllable,
 so anything heard or written splits into words and iconemes in exactly
 one way.
 
-> *bin pungan, finra si lu fin ka li mu ka nu.*
+> *yun xelwon, salce hi gi sal za na mul za jon.*
 >
 > In the beginning, God made the sky and the earth.
 
@@ -38,4 +38,8 @@ slate tools/yamul.sl gen              assign forms, write iconemes.md
 slate tools/yamul.sl split WORD...    split and gloss words
 slate tools/yamul.sl check [FILE...]  verify lexicon.md and the texts
                                       (grammar.md and genesis.md by default)
+slate tools/yamul.sl respell OLD FILE...
+                                      after the forms change, rewrite the
+                                      yamul words in FILEs from OLD (a copy
+                                      of the previous iconemes.md)
 ```

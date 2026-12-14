@@ -1,8 +1,9 @@
 // The iconeme concepts, in assignment order.
 //
 // Each line: NAME tier group [=form] gloss
-//   tier 1   must be a CV iconeme (the shortest, most frequent words)
-//   tier 2+  may be CV or CVn; earlier lines get first pick
+//   tier 1   must be a CV iconeme (the shortest, most frequent words),
+//            unless pinned
+//   tier 2+  may be CV, CVn or CVl; earlier lines get first pick
 //   group    semantic field; forms in one group are kept far apart
 //   =form    pins the form by hand instead of letting tools/yamul.sl choose
 //
@@ -13,11 +14,13 @@
 // tier 1: particles
 PRED      1 gram    marks where the subject ends and the predicate begins
 OBJ       1 gram    marks a direct object
-OF        1 gram    attributive linker: genitive, relative clause, complement clause
+OF        1 gram    attaches a word: possession, description
+CLAUSE    1 gram    attaches a clause: "that", "who", "which"; runs to the next comma
+NAMED     1 gram    the next word is a proper name, not iconemes
 ASK       1 gram    question marker; in compounds, the question word
 NOT       1 gram    negation; alone, "no"
 YES       1 gram    affirmation; alone, "yes"; as a modifier, "true"
-AND       1 gram =mu  and; in compounds, joined, together
+AND       1 gram =mul and; in compounds, joined, together
 OR        1 gram    or
 BUT       1 gram    but
 IF        1 gram    if; potential condition
@@ -151,7 +154,3 @@ FULL      3 qual    full
 EMPTY     3 qual    empty
 FAST      3 qual    fast, quick
 STILL     3 qual    still, calm, unmoving
-
-// added after the first assignment
-NAMED     1 gram    the next word is a proper name, not iconemes
-CLAUSE    1 gram    attaches a clause: "that", "who", "which"; runs to the next comma

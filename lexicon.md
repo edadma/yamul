@@ -5,7 +5,7 @@ The first iconeme is the head; each one after it narrows the word so far.
 `slate tools/yamul.sl check` verifies that every word below splits into
 exactly the iconemes its row names.
 
-Any head-first compound can be made on the spot (*xipin*, WATER + COLD,
+Any head-first compound can be made on the spot (*tolpon*, WATER + COLD,
 "cold water"); the words listed here are the ones whose meaning is more
 than the sum of their parts, or that the grammar relies on.
 
@@ -15,88 +15,88 @@ For the iconemes themselves, see [iconemes.md](iconemes.md).
 
 | Word | Composition | Meaning |
 |---|---|---|
-| *yamu* | THINK + AND | language; the language yamu |
-| *bepan* | SAY + THING | word |
+| *yamul* | THINK + AND | language; the language yamul |
+| *bepil* | SAY + THING | word |
 
 ## Question words
 
 | Word | Composition | Meaning |
 |---|---|---|
-| *pance* | THING + ASK | what |
-| *sence* | PERSON + ASK | who |
-| *gunce* | PLACE + ASK | where |
-| *gance* | TIME + ASK | when |
-| *yece* | BECAUSE + ASK | why |
-| *sunce* | WAY + ASK | how |
-| *pice* | MANY + ASK | how many |
+| *pilru* | THING + ASK | what |
+| *zulru* | PERSON + ASK | who |
+| *hanru* | PLACE + ASK | where |
+| *wonru* | TIME + ASK | when |
+| *meru* | BECAUSE + ASK | why |
+| *venru* | WAY + ASK | how |
+| *buru* | MANY + ASK | how many |
 
 ## Numbers
 
 | Word | Composition | Meaning |
 |---|---|---|
-| *wanme* | FIVE + ONE | six |
-| *wango* | FIVE + TWO | seven |
-| *wanlin* | FIVE + THREE | eight |
-| *wanse* | FIVE + FOUR | nine |
-| *gomun* | TWO + TEN | twenty |
-| *munmun* | TEN + TEN | hundred |
+| *fonta* | FIVE + ONE | six |
+| *fonzi* | FIVE + TWO | seven |
+| *fonrol* | FIVE + THREE | eight |
+| *fonkin* | FIVE + FOUR | nine |
+| *ziman* | TWO + TEN | twenty |
+| *manman* | TEN + TEN | hundred |
 
 ## People
 
 | Word | Composition | Meaning |
 |---|---|---|
-| *senpi* | PERSON + MANY | people |
-| *senran* | PERSON + MALE | man |
-| *senwin* | PERSON + FEMALE | woman |
-| *senlan* | PERSON + LOVE | friend |
-| *feran* | PARENT + MALE | father |
-| *fewin* | PARENT + FEMALE | mother |
-| *leran* | CHILD + MALE | son |
-| *lewin* | CHILD + FEMALE | daughter |
-| *lewefe* | CHILD + SAME + PARENT | brother or sister |
-| *senrungen* | PERSON + KNOW + GIVE | teacher |
-| *finra* | MAKE + ALL | God, the maker of everything |
+| *zulbu* | PERSON + MANY | people |
+| *zulro* | PERSON + MALE | man |
+| *zulcul* | PERSON + FEMALE | woman |
+| *zullul* | PERSON + LOVE | friend |
+| *helro* | PARENT + MALE | father |
+| *helcul* | PARENT + FEMALE | mother |
+| *niro* | CHILD + MALE | son |
+| *nicul* | CHILD + FEMALE | daughter |
+| *nijahel* | CHILD + SAME + PARENT | brother or sister |
+| *zulsingol* | PERSON + KNOW + GIVE | teacher |
+| *salce* | MAKE + ALL | God, the maker of everything |
 
 ## Sky, time and weather
 
 | Word | Composition | Meaning |
 |---|---|---|
-| *tegan* | BRIGHT + TIME | day |
-| *kongan* | DARK + TIME | night |
-| *tepun* | BRIGHT + BEGIN | morning |
-| *konpun* | DARK + BEGIN | evening |
-| *teganne* | BRIGHT + TIME + AFTER | tomorrow |
-| *teganlu* | BRIGHT + TIME + BEFORE | yesterday |
-| *pungan* | BEGIN + TIME | the beginning |
-| *tepon* | BRIGHT + EYE | sun |
-| *konpon* | DARK + EYE | moon |
-| *tefun* | BRIGHT + SMALL | star |
-| *tepan* | BRIGHT + THING | light |
-| *xinan* | WATER + DOWN | rain |
+| *sawon* | BRIGHT + TIME | day |
+| *vuwon* | DARK + TIME | night |
+| *saxel* | BRIGHT + BEGIN | morning |
+| *vuxel* | DARK + BEGIN | evening |
+| *sawonra* | BRIGHT + TIME + AFTER | tomorrow |
+| *sawongi* | BRIGHT + TIME + BEFORE | yesterday |
+| *xelwon* | BEGIN + TIME | the beginning |
+| *sawol* | BRIGHT + EYE | sun |
+| *vuwol* | DARK + EYE | moon |
+| *safin* | BRIGHT + SMALL | star |
+| *sapil* | BRIGHT + THING | light |
+| *tolcol* | WATER + DOWN | rain |
 
 ## The world
 
 | Word | Composition | Meaning |
 |---|---|---|
-| *xiren* | WATER + PATH | river |
-| *xiso* | WATER + BIG | sea; the deep |
-| *xison* | WATER + FIRE | strong drink |
-| *gaso* | PLANT + BIG | tree |
-| *gaxa* | PLANT + BEAUTIFUL | flower |
-| *ginxi* | ANIMAL + WATER | fish |
-| *ginli* | ANIMAL + SKY | bird |
-| *nenca* | AIR + LIVE | breath of life; spirit |
-| *gunca* | PLACE + LIVE | home, house |
-| *ninpan* | EAT + THING | food |
+| *tolpen* | WATER + PATH | river |
+| *tolyol* | WATER + BIG | sea; the deep |
+| *toldin* | WATER + FIRE | strong drink |
+| *piyol* | PLANT + BIG | tree |
+| *pigo* | PLANT + BEAUTIFUL | flower |
+| *hintol* | ANIMAL + WATER | fish |
+| *hinna* | ANIMAL + SKY | bird |
+| *zeljil* | AIR + LIVE | breath of life; spirit |
+| *hanjil* | PLACE + LIVE | home, house |
+| *tenpil* | EAT + THING | food |
 
 ## Actions and states
 
 | Word | Composition | Meaning |
 |---|---|---|
-| *yunrun* | TAKE + KNOW | learn |
-| *genrun* | GIVE + KNOW | teach |
-| *sawa* | REMEMBER + NOT | forget |
-| *sinxan* | STILL + UP | hover |
-| *xinwa* | FORM + NOT | formless |
-| *yogan* | GOOD + TIME | hello, goodbye |
-| *yogen* | GOOD + GIVE | thank you |
+| *punsin* | TAKE + KNOW | learn |
+| *golsin* | GIVE + KNOW | teach |
+| *felyo* | REMEMBER + NOT | forget |
+| *selbal* | STILL + UP | hover |
+| *xanyo* | FORM + NOT | formless |
+| *xunwon* | GOOD + TIME | hello, goodbye |
+| *xungol* | GOOD + GIVE | thank you |

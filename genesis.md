@@ -1,4 +1,4 @@
-# Genesis 1:1–5 in yamu
+# Genesis 1:1–5 in yamul
 
 Connected text, to test the grammar on something it was not written
 around. Every word is checked by `slate tools/yamul.sl check`.
@@ -10,12 +10,12 @@ around. Every word is checked by `slate tools/yamul.sl check`.
 
 In the beginning, God created the heavens and the earth.
 
-> *bin pungan, finra si lu fin ka li mu ka nu.*
+> *yun xelwon, salce hi gi sal za na mul za jon.*
 
-- *bin pungan* — INSIDE + "the beginning", an opening phrase, closed by
+- *yun xelwon* — INSIDE + "the beginning", an opening phrase, closed by
   a comma.
-- *finra* — MAKE + ALL, "the maker of everything".
-- *lu fin* — past + MAKE.
+- *salce* — MAKE + ALL, "the maker of everything".
+- *gi sal* — past + MAKE.
 
 
 ---
@@ -25,20 +25,20 @@ In the beginning, God created the heavens and the earth.
 And the earth was without form and void, and darkness was over the
 face of the deep, and the Spirit of God was hovering over the waters.
 
-> *mu nu si lu xinwa mu fan.*
+> *mul jon hi gi xanyo mul hol.*
 
-> *mu kon si lu rin xan su de xiso.*
+> *mul vu hi gi can bal xe po tolyol.*
 
-> *mu nenca de finra si lu sinxan xan xi.*
+> *mul zeljil po salce hi gi selbal bal tol.*
 
-- *xinwa mu fan* — "formless and empty": two predicates joined by *mu*.
+- *xanyo mul hol* — "formless and empty": two predicates joined by *mul*.
   FORM + NOT keeps the Hebrew pair apart, where a single word for
   "empty" would merge them.
-- *rin xan su de xiso* — EXIST, then the prepositional phrase *xan su*
-  (UP + FRONT, "over the face"), with *de xiso* (of the deep) attached
-  to *su*.
-- *nenca* — AIR + LIVE, breath and spirit at once, as in Hebrew *ruach*.
-- *sinxan* — STILL + UP, "hover".
+- *can bal xe po tolyol* — EXIST, then the prepositional phrase *bal xe*
+  (UP + FRONT, "over the face"), with *po tolyol* (of the deep) attached
+  to *xe*.
+- *zeljil* — AIR + LIVE, breath and spirit at once, as in Hebrew *ruach*.
+- *selbal* — STILL + UP, "hover".
 
 
 ---
@@ -47,11 +47,11 @@ face of the deep, and the Spirit of God was hovering over the waters.
 
 And God said, "Let there be light," and there was light.
 
-> *mu finra si lu be: tepan si rin!*
+> *mul salce hi gi be: sapil hi can!*
 
-> *mu tepan si lu rin.*
+> *mul sapil hi gi can.*
 
-- A statement ending in *!* is a wish or a decree: *tepan si rin!*,
+- A statement ending in *!* is a wish or a decree: *sapil hi can!*,
   "light, exist!".
 
 
@@ -62,12 +62,12 @@ And God said, "Let there be light," and there was light.
 And God saw the light, that it was good. And God divided the light
 from the darkness.
 
-> *mu finra si lu tin ka mi tepan si yo.*
+> *mul salce hi gi don za je sapil hi xun.*
 
-> *mu finra si lu xun ka tepan fi kon.*
+> *mul salce hi gi ren za sapil gu vu.*
 
-- *tin ka mi …* — "saw that …": a clause as the object.
-- *xun ka tepan fi kon* — PART (divide) the light, AWAY (from) the
+- *don za je …* — "saw that …": a clause as the object.
+- *ren za sapil gu vu* — PART (divide) the light, AWAY (from) the
   darkness.
 
 
@@ -78,12 +78,12 @@ from the darkness.
 And God called the light Day, and the darkness he called Night. And
 there was evening and there was morning, the first day.
 
-> *mu finra si lu do ka tepan ge tegan, mu cu si lu do ka kon ge kongan.*
+> *mul salce hi gi xon za sapil hu sawon, mul vo hi gi xon za vu hu vuwon.*
 
-> *mu konpun si lu rin, mu tepun si lu rin: teganme.*
+> *mul vuxel hi gi can, mul saxel hi gi can: sawonta.*
 
-- *do ka X ge Y* — NAME X TOWARD Y: "call X Y".
-- *teganme* — day + ONE, "the first day"; an ordinal is a compounded
+- *xon za X hu Y* — NAME X TOWARD Y: "call X Y".
+- *sawonta* — day + ONE, "the first day"; an ordinal is a compounded
   number.
 
 
@@ -94,6 +94,6 @@ there was evening and there was morning, the first day.
 - **Every word split on the first try**, which was the point of the
   redesign.
 - **This passage needs no proper names.** "Adam" in chapter 2 will be
-  *bo adam* (grammar.md, Names).
+  *wi adam* (grammar.md, Names).
 - **"Let there be"** is carried by *!* alone. A jussive marker may be
   wanted if it turns out to be common.
