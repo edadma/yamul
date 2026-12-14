@@ -5,7 +5,8 @@
 //
 //   slate tools/yamul.sl gen              assign forms, write iconemes.md
 //   slate tools/yamul.sl split WORD...    split and gloss words
-//   slate tools/yamul.sl check            verify lexicon.md and every text
+//   slate tools/yamul.sl check [FILE...]  verify lexicon.md and the texts
+//                                         (grammar.md and genesis.md by default)
 //
 // Run from the repository root.
 
@@ -303,12 +304,34 @@ checkLexicon(table)
     print(s"lexicon.md: ${rows} entries checked")
     errors
 
+val LETTERS = Set(chars("abcdefghijklmnopqrstuvwxyz"))
+
+// The form of the NAMED particle: the word after it is a proper name, which
+// is spelled in yamu's letters but never split into iconemes.
+nameMarker(table)
+    for [form, name] in table
+        if name == "NAMED" then return form
+
+    null
+
+// A name may be any sequence of yamu's letters, in any syllable shape.
+checkName(name)
+    val foreign = filter(chars(name), c -> !VOWEL_SET.has(c) && !ONSET_SET.has(c))
+
+    if foreign.length == 0
+        { ok: true }
+    else
+        { ok: false, error: s"name \`${name}\`: ${foreign.join(", ")} is not a yamu letter" }
+
 // Every line of a text that starts with `> *` is yamul; each of its words must
-// split into iconemes.
+// split into iconemes, except a name, which is the word after the NAMED
+// particle and need only be spelled in yamu's letters.
 checkText(table, file)
     val text = readFileSync(file)
+    val marker = nameMarker(table)
     var errors = 0
     var words = 0
+    var names = 0
 
     if !text.ok then return 0
 
@@ -316,21 +339,28 @@ checkText(table, file)
         if !line.startsWith("> *") then continue
 
         val body = line[2..].replaceAll("*", "")
+        var nameNext = false
 
         for raw in body.split(" ")
-            val w = filter(chars(raw.lower()), c -> VOWEL_SET.has(c) || ONSET_SET.has(c)).join("")
+            val w = filter(chars(raw.lower()), c -> LETTERS.has(c)).join("")
 
             if w == "" then continue
 
-            val g = gloss(table, w)
+            val g = if nameNext then checkName(w) else gloss(table, w)
 
-            words += 1
+            if nameNext then names += 1 else words += 1
 
             if !g.ok
                 print(s"${file}:", g.error)
                 errors += 1
 
-    print(s"${file}: ${words} words checked")
+            nameNext = w == marker
+
+        if nameNext
+            print(s"${file}: \`${marker}\` ends a line, with no name after it")
+            errors += 1
+
+    print(s"${file}: ${words} words and ${names} names checked")
     errors
 
 // ---------------------------------------------------------------- commands
@@ -355,7 +385,9 @@ args[0] match
         val table = loadTable()
         var errors = checkLexicon(table)
 
-        for f in ["grammar.md", "genesis.md"]
+        val files = if args.length > 1 then args.slice(1) else ["grammar.md", "genesis.md"]
+
+        for f in files
             errors += checkText(table, f)
 
         if errors > 0

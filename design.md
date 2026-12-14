@@ -83,6 +83,18 @@ modifiers and verbs made sentences ambiguous in a way stress cannot fix.
 everywhere. Toki Pona's *li* and *e* do the same job.
 
 
+### Names are marked, not respelled
+
+A foreign name spelled in iconeme syllables would be heard as a compound:
+*dama* is FOOT + HEART. So **a name follows the particle *bo* (NAMED)**,
+which tells the listener not to split the next word. Because nothing
+splits it, a name needs only yamu's sounds, not its syllable rules —
+*bo adam*, *bo yamul* — and names keep close to their own languages
+instead of being forced into CV shapes. *do* (NAME) could not do this
+job: it is a verb, and *ka do …* would be ambiguous between "the name
+…" and an object.
+
+
 ---
 
 ## 3. How forms are assigned
@@ -133,16 +145,12 @@ are the ones that should sound least alike.
 
 ## 5. Open issues
 
-1. **Proper names.** A foreign name spelled in yamu syllables is heard
-   as a compound of iconemes (*dama* is FOOT + HEART). A name needs a
-   marker that says "the next word is a name, not iconemes" — a particle
-   before it, or a reserved syllable that never begins an iconeme.
-2. **Relative clauses in the subject** need the reader to find the
+1. **Relative clauses in the subject** need the reader to find the
    closing comma before knowing whether *de* took a word or a clause.
    Unambiguous, but it requires looking ahead; a clause-opening particle
    distinct from *de* would remove that.
-3. **The vocabulary is a first cut.** 135 of 156 forms are used. The
+2. **The vocabulary is a first cut.** 136 of 156 forms are used. The
    concept list needs testing against more connected text before it
    grows; anything added should earn its place by turning up in several
    texts as a compound that does not work.
-4. **A jussive** ("let there be") is carried by *!* for now.
+3. **A jussive** ("let there be") is carried by *!* for now.

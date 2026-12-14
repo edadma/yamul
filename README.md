@@ -36,5 +36,6 @@ from the repository root:
 ```
 slate tools/yamul.sl gen              assign forms, write iconemes.md
 slate tools/yamul.sl split WORD...    split and gloss words
-slate tools/yamul.sl check            verify lexicon.md, grammar.md, genesis.md
+slate tools/yamul.sl check [FILE...]  verify lexicon.md and the texts
+                                      (grammar.md and genesis.md by default)
 ```

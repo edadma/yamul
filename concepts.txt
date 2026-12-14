@@ -151,3 +151,6 @@ FULL      3 qual    full
 EMPTY     3 qual    empty
 FAST      3 qual    fast, quick
 STILL     3 qual    still, calm, unmoving
+
+// added after the first assignment
+NAMED     1 gram    the next word is a proper name, not iconemes

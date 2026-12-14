@@ -93,9 +93,7 @@ there was evening and there was morning, the first day.
 
 - **Every word split on the first try**, which was the point of the
   redesign.
-- **Proper names have nowhere to go yet.** This passage needs none, but
-  "Adam" in chapter 2 will. *adam* is not a legal word at all, and the
-  nearest legal spelling, *dama*, would be heard as FOOT + HEART. See
-  design.md, open issues.
+- **This passage needs no proper names.** "Adam" in chapter 2 will be
+  *bo adam* (grammar.md, Names).
 - **"Let there be"** is carried by *!* alone. A jussive marker may be
   wanted if it turns out to be common.

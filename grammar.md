@@ -129,6 +129,30 @@ A few iconemes standing alone are grammar rather than content:
 | *wa* | NOT | not; alone, "no" |
 | *ro* | YES | indeed; alone, "yes" |
 | *ce* | ASK | at the end of a sentence, a yes/no question |
+| *bo* | NAMED | the next word is a name (below) |
+
+### Names
+
+**A proper name follows *bo*, and *bo* plus the name stand wherever a
+word can.** The name is not split into iconemes, so it does not have to
+follow the syllable rules: it is any sequence of yamu's sounds, said
+with stress on its first syllable like every word. Sounds yamu lacks are
+replaced by the nearest ones it has (*h* is dropped, *v* becomes *b*,
+*z* becomes *s*, *j* becomes *y*).
+
+> *bo yamul si yamu.*
+
+"Yamul is a language."
+
+> *pe si tin ka bo adam.*
+
+"I see Adam."
+
+To describe a named thing, attach the name with *de*:
+
+> *sen de bo maria si lu xon.*
+
+"The person Maria came."
 
 
 ---
