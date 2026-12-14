@@ -202,6 +202,7 @@ Before the predicate, in this order, all optional:
 
 | Marker | Iconeme | Meaning |
 |---|---|---|
+| *kol* | ALLOW | let, may it be (a wish or decree) |
 | *yo* | NOT | negation |
 | *gi* | BEFORE | past |
 | *so* | NOW | present, emphatic |
@@ -214,7 +215,8 @@ Before the predicate, in this order, all optional:
 | *se* | NECESSARY | must |
 
 A marker is a marker only when another word of the predicate follows it;
-*vo hi gi* on its own is "it is past".
+*vo hi gi* on its own is "it is past", and *le hi kol za tu* is "I allow
+you".
 
 > *le hi yo gi don za tu.*
 
@@ -226,7 +228,7 @@ A marker is a marker only when another word of the predicate follows it;
 
 ### *po* attaches a word, *je* a clause
 
-**_de_ attaches one word** — possession or description — to the noun
+**_po_ attaches one word** — possession or description — to the noun
 before it:
 
 > *hanjil po le hi yol.*
@@ -291,6 +293,20 @@ A command is a sentence with no subject: it starts at *hi*.
 > *hi yo lil!*
 
 "Don't go!"
+
+### Let
+
+*kol* (ALLOW) before the predicate makes a wish or a decree about the
+subject: "let it be so". It comes first among the markers, so *kol yo*
+is "let … not", while *yo kol* is "not let".
+
+> *sa hi kol can!*
+
+"Let there be light!"
+
+> *vo hi kol yo lil.*
+
+"Let them not go."
 
 ### Coordination
 

@@ -169,4 +169,3 @@ are the ones that should sound least alike.
 1. **The vocabulary grows from text.** 130 of 294 forms are used. More
    connected text will show what is missing; a concept earns an iconeme
    only when no compound of the existing ones says it.
-2. **A jussive** ("let there be") is carried by *!* for now.

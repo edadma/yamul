@@ -46,13 +46,14 @@ face of the deep, and the Spirit of God was hovering over the waters.
 
 And God said, "Let there be light," and there was light.
 
-> *mul salce hi gi be: sa hi can!*
+> *mul salce hi gi be: sa hi kol can!*
 
 > *mul sa hi gi can.*
 
 - *sa* — BRIGHT standing alone as a word: "light".
-- A statement ending in *!* is a wish or a decree: *sa hi can!*,
-  "light, exist!".
+- *kol can* — ALLOW + EXIST: "let … be". The Hebrew pairs *yəhî* ("let
+  there be") with *wayhî* ("and there was"), two forms of one verb;
+  yamul keeps the echo with *hi kol can* and *hi gi can*.
 
 
 ---
@@ -99,5 +100,5 @@ there was evening and there was morning, the first day.
   redesign.
 - **This passage needs no proper names.** "Adam" in chapter 2 will be
   *wi adam* (grammar.md, Names).
-- **"Let there be"** is carried by *!* alone. A jussive marker may be
-  wanted if it turns out to be common.
+- **"Let there be"** needed a marker of its own: *kol* (ALLOW) before
+  the predicate.
