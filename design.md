@@ -147,6 +147,14 @@ are the ones that should sound least alike.
   concept that can be said as a compound of iconemes is a compound: cold
   is HOT + NOT, die is LIVE + END, child is PERSON + NEW. Opposites are
   mostly built with NOT.
+- **The iconemes are meant to be a closed set.** The list has been
+  checked against the semantic primes of Wierzbicka and Goddard's
+  Natural Semantic Metalanguage, the roughly 65 concepts that every
+  language studied has a word for. VERY, HAPPEN and TOUCH were missing
+  and were added. KIND is a compound (GROUP + SAME), and DIE, FAR and
+  WORDS were already compounds. The list is larger than the primes on
+  purpose: concrete roots such as WATER, HAND and the numbers to TEN are
+  definable in theory but too basic to spell out in use.
 - **An iconeme has a broad, abstract sense in compounds and a common,
   specific meaning as a word on its own.** BRIGHT is brightness in
   *wonsa* (TIME + BRIGHT, "day"), and the word *sa* alone is "light".
@@ -166,6 +174,6 @@ are the ones that should sound least alike.
 
 ## 5. Open issues
 
-1. **The vocabulary grows from text.** 130 of 294 forms are used. More
-   connected text will show what is missing; a concept earns an iconeme
-   only when no compound of the existing ones says it.
+1. **The set is essentially closed.** 133 of 294 forms are used. A new
+   iconeme comes in only when a translation shows that no compound of the
+   existing ones says the concept.

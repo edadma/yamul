@@ -153,6 +153,12 @@ FULL      3 qual    full
 FAST      3 qual    fast, quick
 HOLY      3 qual    holy, sacred, set apart
 
+// semantic primes found missing when the list was checked against the
+// Natural Semantic Metalanguage primes
+VERY      1 quant   very, much; in compounds, strengthens the iconeme before it
+HAPPEN    2 time    happen, occur, come to pass
+TOUCH     3 act     touch, contact
+
 // Retired: concepts that are compounds of the iconemes above, and so are
 // not iconemes. `respell` expands a retired concept into its parts.
 //   ~NAME  PART PART...

@@ -97,7 +97,8 @@ WATER, *din* FIRE, *don* SEE. A **word** is one iconeme or a compound of
 several.
 
 **A compound is head-first**: the first iconeme says what the thing is,
-and each one after it narrows the word so far.
+and each one after it narrows the word so far. The one exception is
+*su* (VERY), which strengthens the iconeme just before it.
 
 | Word | Parts | Meaning |
 |---|---|---|
@@ -105,6 +106,7 @@ and each one after it narrows the word so far.
 | *dintol* | FIRE + WATER | — fire with water in it |
 | *tolden* | WATER + PATH | river |
 | *zulsingol* | PERSON + KNOW + GIVE | teacher |
+| *hanjilyolsu* | PLACE + LIVE + BIG + VERY | a very big house |
 
 **Every modifier is compounded into the word it modifies.** "Cold water"
 is *tolcenyo*, "a good person" *zulxun*, "two people" *zulzi*, "we" *lebu*

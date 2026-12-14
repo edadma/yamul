@@ -6,7 +6,8 @@ The words of yamul: iconemes used on their own, and compounds of them.
 a compound of iconemes is a compound.** "Cold" is not an iconeme because
 it is HOT + NOT; "die" is LIVE + END. In a compound the first iconeme is
 the head — what the thing is — and each one after it narrows the word so
-far.
+far. The one exception is VERY (*su*), which strengthens the iconeme just
+before it: *hanjilyolsu* is "a very big house".
 
 Write a row as its composition and run `slate tools/yamul.sl relex`: it
 spells the word from the current iconemes. `slate tools/yamul.sl check`
@@ -72,6 +73,7 @@ sentence: *don* is "see" as a predicate and "sight" as a subject.
 | *hen* | MORE | more |
 | *kul* | LESS | less, fewer |
 | *ren* | PART | part, piece; divide |
+| *su* | VERY | very, much |
 
 ## Place and direction
 
@@ -104,6 +106,7 @@ sentence: *don* is "see" as a predicate and "sight" as a subject.
 | *hul* | AGAIN | again |
 | *ve* | CHANGE | change, become |
 | *run* | NEW | new; young |
+| *len* | HAPPEN | happen; event |
 
 ## Wanting and being able
 
@@ -153,6 +156,7 @@ sentence: *don* is "see" as a predicate and "sight" as a subject.
 | *to* | OPEN | open |
 | *gin* | COVER | cover; cloth |
 | *jun* | EXCHANGE | trade, pay |
+| *he* | TOUCH | touch |
 
 ## Life and the body
 
@@ -220,6 +224,12 @@ sentence: *don* is "see" as a predicate and "sight" as a subject.
 | *yamul* | THINK + AND | language; the language yamul |
 | *pilbe* | THING + SAY | word |
 
+## Kinds
+
+| Word | Composition | Meaning |
+|---|---|---|
+| *nanja* | GROUP + SAME | kind, sort, type |
+
 ## Question words
 
 | Word | Composition | Meaning |
@@ -269,6 +279,8 @@ sentence: *don* is "see" as a predicate and "sight" as a subject.
 | Word | Composition | Meaning |
 |---|---|---|
 | *xundon* | GOOD + SEE | beautiful |
+| *yolsu* | BIG + VERY | very big, huge |
+| *xunsu* | GOOD + VERY | very good, excellent |
 | *yoljel* | BIG + SIDE | wide |
 | *folyol* | SOUND + BIG | loud |
 | *nelxun* | FEEL + GOOD | happy |
@@ -306,6 +318,8 @@ sentence: *don* is "see" as a predicate and "sight" as a subject.
 | *wonsara* | TIME + BRIGHT + AFTER | tomorrow |
 | *wonsagi* | TIME + BRIGHT + BEFORE | yesterday |
 | *xelwon* | BEGIN + TIME | the beginning |
+| *wonvel* | TIME + LONG | a long time |
+| *wonfin* | TIME + SMALL | a moment |
 | *zelbal* | AIR + UP | sky, the heavens |
 | *hanyoljel* | PLACE + BIG + SIDE | expanse; the firmament |
 | *wolsa* | EYE + BRIGHT | sun |
