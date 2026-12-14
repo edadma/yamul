@@ -188,7 +188,7 @@ sentence: *don* is "see" as a predicate and "sight" as a subject.
 | *jin* | COLOR | colour |
 | *xan* | FORM | form, shape |
 | *nil* | MARK | mark, sign, letter |
-| *nan* | GROUP | group |
+| *nan* | GROUP | group; gather |
 
 ## Qualities
 
@@ -252,6 +252,8 @@ sentence: *don* is "see" as a predicate and "sight" as a subject.
 | *dalyo* | HARD + NOT | soft |
 | *peyo* | FULL + NOT | empty |
 | *runyo* | NEW + NOT | old |
+| *tolyo* | WATER + NOT | dry |
+| *jelyo* | SIDE + NOT | middle, midst |
 | *sunyo* | NEAR + NOT | far |
 | *yunyo* | INSIDE + NOT | outside |
 | *wanyo* | STRONG + NOT | weak |
@@ -305,6 +307,7 @@ sentence: *don* is "see" as a predicate and "sight" as a subject.
 | *wonsagi* | TIME + BRIGHT + BEFORE | yesterday |
 | *xelwon* | BEGIN + TIME | the beginning |
 | *zelbal* | AIR + UP | sky, the heavens |
+| *hanyoljel* | PLACE + BIG + SIDE | expanse; the firmament |
 | *wolsa* | EYE + BRIGHT | sun |
 | *wolsafin* | EYE + BRIGHT + SMALL | moon |
 | *safin* | BRIGHT + SMALL | star |
@@ -318,6 +321,7 @@ sentence: *don* is "see" as a predicate and "sight" as a subject.
 | *tolyol* | WATER + BIG | sea; the deep |
 | *toldin* | WATER + FIRE | strong drink |
 | *jondal* | EARTH + HARD | stone |
+| *jontolyo* | EARTH + WATER + NOT | dry land |
 | *piyol* | PLANT + BIG | tree |
 | *pixundon* | PLANT + GOOD + SEE | flower |
 | *jilcin* | LIVE + MOVE | animal |
@@ -340,6 +344,7 @@ sentence: *don* is "see" as a predicate and "sight" as a subject.
 |---|---|---|
 | *lillo* | GO + HERE | come |
 | *jiljul* | LIVE + END | die, death |
+| *candon* | EXIST + SEE | appear |
 | *tentol* | EAT + WATER | drink |
 | *salnil* | MAKE + MARK | write |
 | *donnil* | SEE + MARK | read |

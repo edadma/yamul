@@ -165,7 +165,7 @@ To describe a named thing, attach the name with *po*:
 ### The shape
 
 ```
-[opening ,]  SUBJECT  si  [markers]  PREDICATE  [ka OBJECT]...  [PREPOSITION OBJECT]...
+[opening ,]  SUBJECT  hi  [markers]  PREDICATE  [za OBJECT]...  [PREPOSITION OBJECT]...
 ```
 
 - **The subject** is one word, optionally followed by a *po* word or a
@@ -235,7 +235,7 @@ before it:
 
 "My house is big."
 
-**_mi_ attaches a whole clause**, so the listener knows a clause is
+**_je_ attaches a whole clause**, so the listener knows a clause is
 coming as soon as it is heard. **The clause runs to the next comma (a
 pause, in speech) or the end of the sentence**, so a *je* clause that is
 not last is closed with a comma.
@@ -243,6 +243,13 @@ not last is closed with a comma.
 > *zul je le hi gi don, hi zulsingol.*
 
 "The person I saw is a teacher."
+
+When the missing word is the clause's subject, the clause starts at
+*hi*, as a command does:
+
+> *zul je hi gi lillo, hi zulsingol.*
+
+"The person who came is a teacher."
 
 After *za*, a *je* clause is what was seen, said or known:
 

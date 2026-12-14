@@ -1,4 +1,4 @@
-# Genesis 1:1–5 in yamul
+# Genesis 1:1–10 in yamul
 
 Connected text, to test the grammar on something it was not written
 around. Every word is checked by `slate tools/yamul.sl check`.
@@ -89,7 +89,94 @@ there was evening and there was morning, the first day.
 - *wonsajul*, *wonsaxel* — the time when brightness ends and begins:
   evening and morning.
 - *wonsata* — day + ONE, "the first day"; an ordinal is a compounded
-  number.
+  number. The Hebrew itself says *yôm ʾeḥād*, "day one".
+
+
+---
+
+## Verse 6
+
+And God said, "Let there be an expanse in the midst of the waters, and
+let it divide the waters from the waters."
+
+> *mul salce hi gi be: hanyoljel hi kol can yun jelyo po tol, mul vo hi kol kan ren za tol gu tol!*
+
+- *hanyoljel* — PLACE + BIG + SIDE, "a wide place": an expanse, as the
+  Hebrew *rāqîaʿ* is something spread out.
+- *yun jelyo po tol* — INSIDE the middle (SIDE + NOT, "away from the
+  edges") of the water; built like *bal xe po tolyol* in verse 2.
+- *kol kan ren* — let it keep dividing: the Hebrew is a participle,
+  "be dividing", so CONTINUE joins the let marker.
+
+
+---
+
+## Verse 7
+
+And God made the expanse, and divided the waters which were under the
+expanse from the waters which were above the expanse. And it was so.
+
+> *mul salce hi gi sal za hanyoljel, mul vo hi gi ren za tol je hi gi can col hanyoljel, gu tol je hi gi can bal hanyoljel.*
+
+> *mul vo hi gi can ja ti.*
+
+- *tol je hi gi can col hanyoljel,* — "water that was under the
+  expanse": the clause's subject is the missing word, so it starts at
+  *hi*. The comma closes it, and *gu tol …* goes back to *ren*.
+- *gi can ja ti* — existed like that: "it was so". The Hebrew *wayhî
+  kēn* uses the same verb as "there was light", and so does yamul.
+
+
+---
+
+## Verse 8
+
+And God called the expanse Heaven. And there was evening and there was
+morning, the second day.
+
+> *mul salce hi gi xal za hanyoljel min zelbal.*
+
+> *mul wonsajul hi gi can, mul wonsaxel hi gi can: wonsazi.*
+
+- *wonsazi* — day + TWO, as *wonsata* was day + ONE.
+
+
+---
+
+## Verse 9
+
+And God said, "Let the waters under the heavens be gathered together
+into one place, and let the dry land appear." And it was so.
+
+> *mul salce hi gi be: tol je hi can col zelbal, hi kol nan min hanta, mul jontolyo hi kol candon!*
+
+> *mul vo hi gi can ja ti.*
+
+- *tol je hi can col zelbal, hi kol nan* — "let the water that is under
+  the sky gather": yamul has no passive, so the water gathers itself.
+  *nan* (GROUP) as a verb is "gather".
+- *hanta* — PLACE + ONE, "one place".
+- *jontolyo* — EARTH + WATER + NOT, "dry land", the Hebrew *yabbāšāh*,
+  "the dry".
+- *candon* — EXIST + SEE, "be there to be seen": appear.
+
+
+---
+
+## Verse 10
+
+And God called the dry land Earth, and the gathering of the waters he
+called Seas. And God saw that it was good.
+
+> *mul salce hi gi xal za jontolyo min jon, mul vo hi gi xal za nan po tol min tolyol.*
+
+> *mul salce hi gi don za je vo hi xun.*
+
+- *xal za jontolyo min jon* — the dry land is named with the word it was
+  built from, as the Hebrew names *yabbāšāh* as *ʾereṣ*.
+- *nan po tol* — the group of the water, the Hebrew *miqwēh hammayim*,
+  "the gathering of the waters".
+- *don za je vo hi xun* — as in verse 4.
 
 
 ---
@@ -102,3 +189,9 @@ there was evening and there was morning, the first day.
   *wi adam* (grammar.md, Names).
 - **"Let there be"** needed a marker of its own: *kol* (ALLOW) before
   the predicate.
+- **Verses 6–10 needed no new iconemes**, only five new compounds
+  (*hanyoljel*, *jelyo*, *jontolyo*, *tolyo*, *candon*).
+- **A passive is not missed.** "Let the waters be gathered" becomes "let
+  the water gather", and "let the dry land appear" uses EXIST + SEE.
+- **Relative clauses whose subject is missing** start at *hi*; the
+  grammar now says so (grammar.md, *po* and *je*).

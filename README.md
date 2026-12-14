@@ -24,7 +24,7 @@ one way.
   numbers
 - **[iconemes.md](iconemes.md)** — the iconeme dictionary (generated)
 - **[lexicon.md](lexicon.md)** — compound words in settled use
-- **[genesis.md](genesis.md)** — Genesis 1:1–5, with notes
+- **[genesis.md](genesis.md)** — Genesis 1:1–10, with notes
 - **[concepts.txt](concepts.txt)** — the concept list the iconemes are
   assigned from
 
