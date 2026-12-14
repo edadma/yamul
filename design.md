@@ -141,12 +141,8 @@ are the ones that should sound least alike.
    closing comma before knowing whether *de* took a word or a clause.
    Unambiguous, but it requires looking ahead; a clause-opening particle
    distinct from *de* would remove that.
-3. **The *n* + *n* and *n* + *m* junction** (*gunna*) depends on a held
-   nasal, which speakers of languages without long consonants may not
-   hear. If it proves a problem, *n* could be dropped before *n* and *m*
-   in compounds, at the cost of the one-to-one spelling.
-4. **The vocabulary is a first cut.** 135 of 156 forms are used. The
+3. **The vocabulary is a first cut.** 135 of 156 forms are used. The
    concept list needs testing against more connected text before it
    grows; anything added should earn its place by turning up in several
    texts as a compound that does not work.
-5. **A jussive** ("let there be") is carried by *!* for now.
+4. **A jussive** ("let there be") is carried by *!* for now.
